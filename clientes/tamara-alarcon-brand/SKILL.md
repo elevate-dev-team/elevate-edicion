@@ -1,6 +1,6 @@
 ---
 name: "tamara-alarcon-brand"
-description: "Marca y estilo de edición de Tamara Alarcón (TA), AP Propiedades en Canning–San Vicente–Guernica: Gibson (subtítulos y rótulos) + Amandine (portadas y resaltados) de Adobe Fonts, subtítulos palabra por palabra en un renglón, títulos café con glow y barra café, rótulos de nombre y rol del equipo, paleta café/beige, música corporate, portadas con el texto arriba de la cabeza y golpe café con contorno blanco. Usar junto con edicion-reels-base."
+description: "Marca y estilo de edición de Tamara Alarcón (TA), AP Propiedades en Canning–San Vicente–Guernica: Gibson (subtítulos y rótulos) + Amandine (portadas y resaltados) de Adobe Fonts, subtítulos palabra por palabra en un renglón, títulos café con glow y barra café, rótulos de nombre y rol del equipo, motion de marca liviano en café/lino (checklist, sellos, navegador con el padrón de martilleros) que nunca tapa a Tamara, paleta café/beige, música corporate, portadas con el texto arriba de la cabeza y golpe café con contorno blanco. Usar junto con edicion-reels-base."
 ---
 
 # Tamara Alarcón (TA) — Marca para video
@@ -16,7 +16,8 @@ Reglas obligatorias (márgenes, cara, audio, música, fin al terminar de hablar,
 - Carpeta: `{CARPETA_CLIENTE}/01 REELS/<MES>/<DD-MM TA Título>/` con `VIDEOS/ VOZ/ RECURSOS/ MUSICA/ PROYECTO/ PORTADA/ LISTOS/`. El final va en `LISTOS/` con el nombre de la carpeta `.mp4`.
 - Formato: 1080×1920, **30 fps**, 20–55 s.
 - Logo: no se usa. Placa final: no.
-- **Videos simples**: a cámara (o voz en off) + B-roll de apoyo. Nada de motion recargado.
+- **Videos simples**: a cámara (o voz en off) + B-roll de apoyo. Nada de motion recargado. Cuando el editor pide motion (21-11), va el de la sección "Motion de marca": en el aire de pared arriba de la cabeza o en placas lino, nunca encima de Tamara.
+- **Sincronía de los crudos** (21-11): en las tomas de iPhone la voz llega **~70 ms antes** que los labios (mediana −73 ms en las P/B/M, medido a 60 fps; el mismo problema que AR 05-10). Medirlo en cada video y corregirlo adelantando la imagen (21-11: `SYNC_FR = 2` en el `srcFrame` de Remotion), sin mover voz, subtítulos ni SFX.
 
 ## 1. El manual vs. los videos
 Del manual hay **paleta** (`00 IMAGEN DE MARCA/Tamara alarcon paleta.png`, Coolors) y **fuentes** (`00 IMAGEN DE MARCA/FUENTES TAMARA ALCON.docx`). La identidad para video sale de las piezas aprobadas (sección 6).
@@ -85,6 +86,14 @@ Se usan 1–3 por video para el concepto clave. Título **o** subtítulo, nunca 
 - Si se nombra a alguien que no tiene clip, **igual va en el rótulo** con quien comparte el plano: "**JOHA Y RO** / Asesoras comerciales" (corrección del usuario, 2026-10-22).
 - Rol de Tamara: el rótulo cubre lo que dice ("yo, / **TAMARA** / lidero la negociación"), arriba de su cabeza.
 
+### Motion de marca (21-11, aprobado)
+Pedido del usuario: motion como en DC, ISM, AR y REB, que acompañe la narración y no tape a Tamara ni la propiedad.
+- **Arriba de la cabeza**, en el aire de pared (pelo medido con la máscara de Vision por toma, con el zoom máximo del plano; ~26 px de aire): título-golpe con barra café, cronómetro (disco lino, borde café, arco beige que se llena), píldoras **MATRICULADA** (lino + check beige) y **ACTIVA** (café + punto beige) que caen con rebote, íconos en discos lino (guardar / compartir con un avión que sale y vuelve al centro), burbuja de mensaje con puntos que pasa a café con doble check.
+- **Placa lino** (fondo `MotionBg`: lino con viñeta beige y grano) para listas: tarjeta blanca con filete café, línea Light arena + golpe **SIGNIFICA** con barra café, filas check beige + ícono de línea café (birrete, edificio del colegio, hoja firmada) + Gibson Bold café 50, el bloque centrado con su ancho final dentro de x 180–900.
+- **Navegador**: ventana de 720 px (barra café con tres puntos y la URL que se escribe al decirla, candado café) con capturas reales del sitio; arranca con la página entera y se acerca a lo que nombra (≥1,5×), recuadro café con pop sobre el campo de búsqueda; debajo, "podés **chequear** esto" en Light café. Los resultados con datos de terceros no se muestran.
+- **Tachado** de una frase dentro del subtítulo ("~~detalle formal~~"): línea café de 12 px con contorno blanco que se dibuja apenas se dice; el renglón se queda hasta el corte.
+- Subtítulos de los planos a la mesa: **debajo del mentón** (mentón medido por toma). Sobre las placas, sin subtítulo (lo dicen las filas).
+
 ### Íconos y listas
 - **Check**: círculo beige `#D2C3B7` con tilde blanca redondeada y sombra café; entra con pop. Para requisitos o confirmaciones.
 - **Checklist**: ✅ + texto Gibson Bold blanco, alineado a la izquierda, ítems que entran uno por uno sobre B-roll suave.
@@ -96,7 +105,7 @@ Se usan 1–3 por video para el concepto clave. Título **o** subtítulo, nunca 
 - Look natural, cálido; no exagerar el color.
 
 ### Música y SFX
-- **Música corporate para redes**, nunca infantil (corrección TA 06-10, 2026-10-20: "Happy Home" de Mixkit fue "MUY INFANTIL"). Aprobadas: *Uplifting Bass* (Mixkit 726, 06-10), *Talent in the Air* (Mixkit 473, 13-10, a −16 dB bajo la voz con hueco de EQ suave), *Motivating Mornings* (Mixkit 33, 05-10), *Digital Clouds* (Mixkit 175, 09-11: banda de la voz 10,8 dB bajo el total, a −16 dB bajo la voz con hueco de EQ suave, voz −12,3 / música −28,3 LUFS). No repetir el mismo tema en videos consecutivos. *Close Up* (Mixkit 1167) tiene voz cantada: no usar.
+- **Música corporate para redes**, nunca infantil (corrección TA 06-10, 2026-10-20: "Happy Home" de Mixkit fue "MUY INFANTIL"). Aprobadas: *Uplifting Bass* (Mixkit 726, 06-10), *Talent in the Air* (Mixkit 473, 13-10, a −16 dB bajo la voz con hueco de EQ suave), *Motivating Mornings* (Mixkit 33, 05-10), *Digital Clouds* (Mixkit 175, 09-11: banda de la voz 10,8 dB bajo el total, a −16 dB bajo la voz con hueco de EQ suave, voz −12,3 / música −28,3 LUFS), *PlaceIt World 01* (Mixkit 724, 21-11: instrumental, banda 9 dB bajo el total, −16 dB bajo la voz, voz −12,5 / música −28,5 LUFS; alineado para que el tema termine con la última palabra). No repetir el mismo tema en videos consecutivos. *Close Up* (Mixkit 1167) tiene voz cantada: no usar.
 - Niveles: **todo según `edicion-reels-base`** (densidad del tema, master −11 LUFS). Las referencias viejas están en −23 LUFS: no copiar ese volumen.
 - SFX discretos: whoosh en los cortes, efecto cinemático en los light leaks, pop en cada título y rótulo (~30 en 53 s en 13-10, aprobado).
 
@@ -104,6 +113,8 @@ Se usan 1–3 por video para el concepto clave. Título **o** subtítulo, nunca 
 - Primero material propio (barrios, casas, lagunas, clips del equipo). **Nunca** stock o IA para representar un barrio o propiedad real de Tamara: pedir material del desarrollador.
 - Stock de apoyo conceptual sí: manos firmando, documentos, llaves, apretón de manos, reunión de asesoramiento, vida en jardín/parrilla. Personas que se lean argentinas/latinas, ambientes cálidos; nada de casas americanas.
 - Para "horarios / organización": **agenda o calendario**, no rompecabezas (corrección TA 06-10: "queda raro").
+- **Nada que se lea "yankee"** (corrección del usuario, 2026-11-24, TA 21-11: un graduado con toga y birrete "más al estilo yankee… desentona con la clienta ya que vende en Argentina"). Si no hay stock que se lea argentino, **placa con la paleta** (lino → beige) y motion encima.
+- Billetes: verificar la moneda cuadro a cuadro (en 21-11 un clip de "dólares" eran zlotys polacos).
 - No repetir stock entre videos consecutivos.
 
 ### Tamara sin grabarse (voz en off)
@@ -122,6 +133,7 @@ Analizadas (2026-10-22) en `{CARPETA_CLIENTE}/01 REELS/*/PORTADA/`: 05-10 "Así 
 - Foto cálida; sujeto con más luz que el fondo (§4 de `portadas-reels`).
 - **Si la cabeza llega muy arriba** (selfie con el pelo en y ≈ 560, no entra el texto arriba dentro del cuadrado): bajar el cuadro (09-11: 280 px) y rellenar la franja de arriba, que queda fuera del cuadrado, con el espejo del borde superior bajo el degradé café (alfa 0,82). El mentón tiene que seguir dentro del cuadrado (≤ 1500). Elegir un cuadro con boca cerrada y ojos abiertos aunque no sea el arranque del video (09-11 usó el final del CTA).
 - Ejemplo aprobado: 09-11 "Le pregunté al / desarrollador de / **TORRE VENECIA**" — Gibson Bold 74 blanco + Heavy 106 café `#3A332E` con contorno blanco de 10 px, texto en y 520–750, 50 px sobre el pelo; script en `PROYECTO/portada/portada.py` del video.
+- **A veces Tomi entrega su propia portada corregida** (21-11: PNG en `PORTADA/` con el nombre del video): esa es la que va en el frame 0; las opciones mías pasan a `PROYECTO/portada/anteriores/`. La suya en 21-11: "¿Tu inmobiliaria está / **HABILITADA?** / Chequealo en 30 segundos" sobre Tamara a la mesa, mismo sistema (Bold blanco + golpe café con contorno blanco).
 - Ejemplo aprobado: 13-10 "El equipo / **DETRÁS** / de cada casa" — Johanna cruzando la puerta (cuadro del video con zoom 1,35), Gibson Bold 80 blanco + Gibson Heavy 156 café con contorno blanco de 11 px; las colas de "equipo" quedan 6 px sobre el contorno y "de cada casa" 8 px debajo; texto en y 520–798, a 31 px del pelo.
 
 ## 6. Referencias aprobadas (REFERENCIA, no fórmula)
@@ -143,6 +155,11 @@ Analizadas (2026-10-22) en `{CARPETA_CLIENTE}/01 REELS/*/PORTADA/`: 05-10 "Así 
 - Light leak en cada bloque (hook / P1 / P2 / P3 / CTA), zoom-blur y whip en el resto; 25 SFX. Palabras clave del subtítulo en Gibson Heavy MAYÚSCULA beige (como 08-09 y 10-09).
 - Voz original procesada con `voz_cadena.py` por tramo (v2; la versión con la voz de Adobe se descartó por deformar palabras). Zócalo "SERGIO MAYOR / Mayor Desarrollos". Aprobado 2026-11-02.
 
+### E. Educativo a cámara con motion — `21-11 TA Tu inmobiliaria está habilitada` (42,3 s)
+- 5 tomas a la mesa (pared geométrica + listones de madera), una por bloque; dijo una versión corta del guion (el editor eligió editar con lo grabado). Hook con título **SEÑA** sobre dólares, **FRENÁ** y cronómetro arriba de la cabeza, B-roll de dolor de cabeza; **MATRICULADO** arriba de la cabeza; "detalle formal" tachado; placa lino con checklist formación / control de un colegio / responsabilidad real; **CHEQUEÁ** sobre una lupa; píldoras MATRICULADA + ACTIVA; navegador con el padrón real de martillerosba.org.ar; CTA con íconos guardar/compartir y burbuja.
+- Dice "martillerosba punto gob punto ar", pero el dominio real es **martillerosba.org.ar** (el .gob/.gov no existe): en pantalla va el real y ese tramo va sin subtítulo.
+- Voz de Adobe (desfase 0) + `voz_cadena.py … mejorada`; light leaks en los 4 bloques, whip/zoom en el resto; 33 SFX. v2 con la imagen adelantada 2 cuadros por la sincronía del crudo. Aprobado 2026-11-24.
+
 ## 7. Ideas que pueden sumar (opcionales)
 - Rotoscopia en el gancho cuando el fondo lo permita.
 - Prueba social: material de firmas o entregas reales antes que stock.
@@ -152,4 +169,5 @@ Analizadas (2026-10-22) en `{CARPETA_CLIENTE}/01 REELS/*/PORTADA/`: 05-10 "Así 
 - 2026-10-20 — Skill creada.
 - 2026-10-20 (06-10) — Música corporate, no infantil; blanco y negro corto; agenda en vez de rompecabezas; no repetir stock entre videos consecutivos.
 - 2026-11-02 (09-11) — Entrevista a desarrollador: preguntas como títulos numerados, zócalo con nombre real (nunca "NOMBRE"), selfies espejadas, portada con el cuadro bajado. v2: preguntas completas, pausas largas recortadas, voz original en vez de Adobe, música −19 dB. Aprobado.
+- 2026-11-24 (21-11) — Motion de marca aprobado; graduado "estilo yankee" reemplazado por placa de la paleta; voz adelantada ~70 ms en el crudo (corregido adelantando la imagen 2 cuadros); ícono de compartir centrado en su círculo (centrar por el centroide del dibujo); portada de Tomi. Aprobado.
 - 2026-10-22 (13-10) — Fuentes: **Gibson + Amandine**, no Montserrat. Nombres en enumeración sin silencios largos. Rótulo de nombre separado de los subtítulos. Nombrar a quien no tiene clip ("JOHA Y RO"). Cierre con B-roll y no con Tamara. Portada con golpe café de contorno blanco (como CANNING).
