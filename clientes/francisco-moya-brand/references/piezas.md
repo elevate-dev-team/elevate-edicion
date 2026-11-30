@@ -54,3 +54,9 @@ Base: `{CARPETA_CLIENTE}/01 REELS/2026/`. Todas 1080×1920, 25 fps. Análisis 20
 4. Reunión de equipo (IMG_3005) — "SABE QUE NO PUEDE / HACER TODO **SOLA.**" + línea + bajada (equipo, delega, la mejor atención en Bold). Primero fue un video de Fran yendo al auto con la patente difuminada; Tomi lo cambió por esta foto.
 5. Video de la fuente del parque (IMG_9220.MOV, recorte y=120, 0–5 s, **5.mp4**) — pastilla "TIENE CLARO" + "SU PORQUÉ." gigante + bajada.
 6. Fran jugando al pool (IMG_5829, 116 % anclada arriba) — pregunta arriba con "RESULTADOS ASÍ?" en rojo; abajo "Comentá / "ELEVATE" / y te contamos cómo podemos **ayudarte a conseguirlo** 🚀" + logo Elevate.
+
+## 30-11 FM Carrusel webinar orgánico 1 — carrusel de webinar 1080×1440 (4 placas) ★ primer carrusel de webinar aprobado
+- Ruta: `02 CARROUSEL/11 NOVIEMBRE/30-11 FM Carrusel webinar organico 1/` (fotos sueltas en la raíz, `proyecto/` y `PLACAS v2/`). Referencia de estilo: `Carruseles pauta/` (Orlando, Tampa, Miami).
+- Guion de Tomi, textual y con voseo: tapa "¿Un mes vendés y al siguiente no sabés de dónde va a venir tu próximo cliente?", después "Los referidos no pueden ser tu única fuente de clientes", "¿Qué vas a aprender en esta clase?" (3 puntos) y el cierre "Es momento de dejar de depender de los referidos", con la clase el martes 8/12 a las 7 PM (Miami).
+- Fotos: el skyline de Miami desde el malecón (IMG_9235) en la tapa y Fran sonriendo frente a la rueda de Bayside (IMG_9217) en el cierre.
+- Revisión: la v1 llevaba textos míos. La v2 tomó el guion, y se le sumó "LINK EN LA BIO" debajo del botón. Aprobado 2026-11-30. Detalle en SKILL.md §15.
