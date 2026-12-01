@@ -60,3 +60,9 @@ Base: `{CARPETA_CLIENTE}/01 REELS/2026/`. Todas 1080×1920, 25 fps. Análisis 20
 - Guion de Tomi, textual y con voseo: tapa "¿Un mes vendés y al siguiente no sabés de dónde va a venir tu próximo cliente?", después "Los referidos no pueden ser tu única fuente de clientes", "¿Qué vas a aprender en esta clase?" (3 puntos) y el cierre "Es momento de dejar de depender de los referidos", con la clase el martes 8/12 a las 7 PM (Miami).
 - Fotos: el skyline de Miami desde el malecón (IMG_9235) en la tapa y Fran sonriendo frente a la rueda de Bayside (IMG_9217) en el cierre.
 - Revisión: la v1 llevaba textos míos. La v2 tomó el guion, y se le sumó "LINK EN LA BIO" debajo del botón. Aprobado 2026-11-30. Detalle en SKILL.md §15.
+
+## 02-12 FM Carrusel webinar orgánico 2 — caso de éxito 1080×1440 (5 placas) ★ variante caso de éxito del carrusel de webinar
+- Ruta: `02 CARROUSEL/12 DICIEMBRE/02-12 FM Carrusel webinar organico 2/` (fotos sueltas y `PORTADA.png` en la raíz, `proyecto/` y `PLACAS v1/`).
+- Guion de Tomi, textual: "De depender de los referidos a poner 8 propiedades bajo contrato en 3 meses. La historia de Angélica Medina." → sus dos fuentes (referidos y leads del broker), sin control → construyó un sistema propio de marketing y contenido → 8 propiedades bajo contrato en 3 meses con clientes que no la conocían → masterclass gratuita, martes 8 de diciembre, en vivo por Zoom, 7 PM (Miami).
+- Fotos: PORTADA (Fran y Angélica en el porche) en la tapa y Fran al teléfono frente al río de Miami (IMG_0839) en el cierre. Las otras 6 de la carpeta no se usaron.
+- Aprobado sin correcciones el 2026-12-01. Detalle en SKILL.md §15, "Variante caso de éxito".
