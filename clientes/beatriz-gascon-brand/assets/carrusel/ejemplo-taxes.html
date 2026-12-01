@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>BGR carrusel taxes</title>
+<style>
+@font-face{font-family:Inter;font-weight:500;src:url(fonts/Inter_24pt-Medium.ttf)}
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/Inter_24pt-SemiBold.ttf)}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/Inter_24pt-Bold.ttf)}
+@font-face{font-family:Inter;font-weight:800;src:url(fonts/Inter_24pt-ExtraBold.ttf)}
+@font-face{font-family:Fr;font-weight:900;src:url(fonts/Fraunces_72pt_Soft-Black.ttf)}
+@font-face{font-family:Fr;font-weight:900;font-style:italic;src:url(fonts/Fraunces_72pt_Soft-BlackItalic.ttf)}
+@font-face{font-family:Fr;font-weight:700;src:url(fonts/Fraunces_72pt_Soft-Bold.ttf)}
+@font-face{font-family:Fr;font-weight:600;font-style:italic;src:url(fonts/Fraunces_72pt_Soft-SemiBoldItalic.ttf)}
+:root{--navy:#062A3A;--cel:#85D3ED;--crema:#F1DBA3;--oro:#D5A23C}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden;background:var(--navy)}
+section{display:none;position:relative;width:1080px;height:1350px;overflow:hidden;font-family:Inter;color:#fff;
+  background:radial-gradient(120% 80% at 20% 0%,#0c3b50 0%,var(--navy) 60%,#04202d 100%)}
+section.on{display:block}
+.grano::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.045;z-index:5;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.fondo{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(4px) saturate(.9)}
+.velo{position:absolute;inset:0}
+.cont{position:absolute;left:80px;right:80px}
+.ante{font-weight:700;font-size:34px;letter-spacing:-.01em;color:var(--cel);text-transform:uppercase;line-height:1}
+.golpe{font-family:Fr;font-weight:900;color:var(--crema);line-height:.86;letter-spacing:-.03em}
+.golpe i{font-style:italic;display:block}
+.trazo{display:block;height:34px;margin-top:6px}
+.trazo path{fill:none;stroke:var(--oro);stroke-width:11;stroke-linecap:round;stroke-linejoin:round}
+.cuerpo{font-weight:600;font-size:46px;line-height:1.22;letter-spacing:-.02em}
+.cuerpo b{font-weight:800}
+.cuerpo em{font-family:Fr;font-weight:600;font-style:italic;color:var(--crema);font-size:1.08em;letter-spacing:-.01em}
+.pie{position:absolute;left:80px;right:80px;bottom:72px;display:flex;justify-content:space-between;align-items:center}
+.firma{display:flex;align-items:center;gap:14px;font-weight:700;font-size:26px;letter-spacing:-.01em}
+.firma::before{content:"";width:44px;height:3px;background:var(--cel);border-radius:2px}
+.num{font-weight:700;font-size:26px;color:var(--cel);letter-spacing:.04em}
+.desliza{font-weight:800;font-size:28px;letter-spacing:.08em;color:var(--crema)}
+.pastilla{display:inline-block;background:var(--crema);color:var(--navy);font-weight:800;font-size:40px;letter-spacing:-.01em;
+  padding:26px 46px;border-radius:999px}
+.persona{position:absolute;filter:brightness(1.04) contrast(1.02) drop-shadow(0 20px 40px rgba(0,0,0,.35))}
+.curva{position:absolute;fill:none;stroke-linecap:round}
+.contorno{position:absolute;font-family:Fr;font-weight:900;font-style:italic;color:transparent;-webkit-text-stroke:2px rgba(133,211,237,.12);
+  letter-spacing:-.03em;line-height:.85;white-space:nowrap}
+.caja{background:rgba(6,42,58,.72);border:1.5px solid rgba(133,211,237,.35);border-radius:28px;backdrop-filter:blur(10px)}
+.fila{display:flex;align-items:center;gap:26px}
+.rot{width:210px;font-weight:800;font-size:28px;color:var(--cel);letter-spacing:.02em}
+.barra{flex:1;height:22px;border-radius:11px;background:rgba(255,255,255,.10);position:relative;overflow:hidden}
+.barra span{position:absolute;left:0;top:0;bottom:0;border-radius:11px;background:linear-gradient(90deg,var(--crema),var(--oro))}
+.lista{display:flex;flex-direction:column;gap:26px}
+.item{display:flex;align-items:center;gap:30px}
+.item .nro{font-family:Fr;font-weight:900;font-style:italic;color:var(--oro);font-size:96px;line-height:.8;width:70px;text-align:center}
+.item .tx{font-weight:600;font-size:44px;line-height:1.15;letter-spacing:-.02em}
+.item .tx b{font-weight:800}
+.ico{width:40px;height:40px;flex:none;margin-left:6px}
+.barra.punteada{background:none;border:3px dashed rgba(241,219,163,.55)}
+.no{font-weight:800;font-size:24px;letter-spacing:.06em;color:rgba(255,255,255,.55);width:120px;text-align:right}
+.si{font-weight:800;font-size:24px;letter-spacing:.06em;color:var(--crema);width:120px;text-align:right}
+</style></head>
+<body>
+
+<!-- 1 · PORTADA -->
+<section id="s1" class="grano">
+  <svg class="curva" style="left:-40px;top:1040px" width="520" height="200" viewBox="0 0 520 200"><path d="M0 150 C 160 60, 330 40, 520 70" stroke="rgba(213,162,60,.55)" stroke-width="2.5"/><path d="M0 200 C 170 110, 340 95, 520 115" stroke="rgba(133,211,237,.10)" stroke-width="60"/></svg>
+  <svg class="curva" style="left:860px;top:560px" width="260" height="140" viewBox="0 0 260 140"><path d="M0 110 C 70 40, 160 20, 260 30" stroke="rgba(213,162,60,.55)" stroke-width="2.5"/></svg>
+  <img class="persona" src="img/beatriz.png" style="height:1060px;right:-130px;bottom:-138px">
+  <div class="cont" style="top:110px">
+    <div class="ante">¿Cuánto tengo que</div>
+    <div class="golpe" style="font-size:182px;margin-top:26px">declarar<i>en taxes</i></div>
+    <svg class="trazo" style="width:560px" viewBox="0 0 560 34" preserveAspectRatio="none"><path d="M8 22 C 150 12, 360 8, 535 14 C 548 14, 552 22, 542 24"/></svg>
+  </div>
+  <div class="cont" style="top:660px;right:auto">
+    <div class="cuerpo" style="font-size:56px;line-height:1">para poder</div>
+    <div class="golpe" style="font-size:112px;margin-top:10px"><i>comprar?</i></div>
+  </div>
+  <div class="pie" style="bottom:72px;flex-direction:column;align-items:flex-start;gap:34px">
+    <div class="desliza">DESLIZA →</div>
+    <div class="firma">Beatriz Gascón</div>
+  </div>
+</section>
+
+<!-- 2 · NO HAY UN NÚMERO FIJO -->
+<section id="s2" class="grano">
+  <div class="fondo" style="background-image:url(img/fondo_7986.jpg);background-position:center 55%"></div>
+  <div class="velo" style="background:linear-gradient(180deg,rgba(6,42,58,.94) 0%,rgba(6,42,58,.80) 40%,rgba(6,42,58,.55) 62%,rgba(6,42,58,.85) 100%)"></div>
+  <div class="cont" style="top:120px">
+    <div class="ante">No hay un</div>
+    <div class="golpe" style="font-size:176px;margin-top:26px">número<i>fijo.</i></div>
+    <svg class="trazo" style="width:330px" viewBox="0 0 330 34" preserveAspectRatio="none"><path d="M8 22 C 90 12, 210 8, 305 14 C 318 14, 322 22, 312 24"/></svg>
+    <p class="cuerpo" style="margin-top:50px">Depende de</p>
+    <div class="caja lista" style="margin-top:30px;padding:40px 44px">
+      <div class="item"><div class="nro">1</div><div class="tx">tus <b>ingresos,</b></div></div>
+      <div class="item"><div class="nro">2</div><div class="tx">de tus <b>deudas</b></div></div>
+      <div class="item"><div class="nro">3</div><div class="tx">y del <b>precio de la casa</b><br>que quieras comprar.</div></div>
+    </div>
+  </div>
+  <div class="pie"><div class="firma">Beatriz Gascón</div><div class="num">02 / 04</div></div>
+</section>
+
+<!-- 3 · POR TU CUENTA -->
+<section id="s3" class="grano">
+  <div class="contorno" style="font-size:330px;left:-20px;top:1030px">taxes</div>
+  <div class="cont" style="top:120px">
+    <div class="ante">Si trabajas</div>
+    <div class="golpe" style="font-size:176px;margin-top:26px">por tu<i>cuenta,</i></div>
+    <svg class="trazo" style="width:500px" viewBox="0 0 500 34" preserveAspectRatio="none"><path d="M8 22 C 130 12, 320 8, 475 14 C 488 14, 492 22, 482 24"/></svg>
+    <p class="cuerpo" style="margin-top:44px;font-size:44px">el prestamista por lo general mira<br>tus <b>últimas dos declaraciones</b> y usa<br>lo que te quedó <em>después de las<br>deducciones,</em> no lo que facturaste.</p>
+    <div class="caja" style="margin-top:44px;padding:36px 44px;display:flex;flex-direction:column;gap:26px">
+      <div style="font-weight:800;font-size:26px;letter-spacing:.06em;color:#fff;opacity:.9">LO QUE MIRA EL PRESTAMISTA</div>
+      <div class="fila"><div class="rot">FACTURASTE</div><div class="barra punteada"></div><svg class="ico" viewBox="0 0 40 40"><path d="M11 11 L29 29 M29 11 L11 29" stroke="rgba(255,255,255,.5)" stroke-width="5" stroke-linecap="round" fill="none"/></svg></div>
+      <div class="fila"><div class="rot">TE QUEDÓ</div><div class="barra"><span style="width:55%"></span></div><svg class="ico" viewBox="0 0 40 40"><path d="M9 21 L17 29 L31 12" stroke="#F1DBA3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div>
+    </div>
+  </div>
+  <div class="pie"><div class="firma">Beatriz Gascón</div><div class="num">03 / 04</div></div>
+</section>
+
+<!-- 4 · CTA -->
+<section id="s4" class="grano">
+  <div class="fondo" style="background-image:url(img/fondo_7949.jpg);background-position:center 45%"></div>
+  <div class="velo" style="background:linear-gradient(180deg,rgba(6,42,58,.92) 0%,rgba(6,42,58,.74) 45%,rgba(6,42,58,.64) 75%,rgba(6,42,58,.86) 100%)"></div>
+  <img class="persona" src="img/beatriz.png" style="height:820px;left:-190px;bottom:-40px">
+  <div class="cont" style="top:120px">
+    <div class="ante">Si piensas comprar,</div>
+    <div class="golpe" style="font-size:150px;margin-top:26px">habla con un<i>prestamista</i></div>
+    <svg class="trazo" style="width:760px" viewBox="0 0 760 34" preserveAspectRatio="none"><path d="M8 22 C 200 12, 490 8, 735 14 C 748 14, 752 22, 742 24"/></svg>
+  </div>
+  <div style="position:absolute;left:530px;right:60px;top:690px">
+    <p class="cuerpo">y con tu <b>contador</b><br>antes de presentar<br><em>tus taxes.</em></p>
+    <div class="pastilla" style="margin-top:52px">ESCRÍBEME</div>
+  </div>
+  <div class="pie" style="justify-content:flex-end"><div class="firma">Beatriz Gascón</div></div>
+</section>
+
+<script>
+const n=(location.hash||'#1').slice(1);document.getElementById('s'+n).classList.add('on');
+</script>
+</body></html>
