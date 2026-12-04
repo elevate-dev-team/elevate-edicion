@@ -10,6 +10,8 @@ Lo que se usó en las referencias (Motion Array, se descarga dentro de cada `PRO
 
 - *Funkee Monkeee* (Mixkit, instrumental medido con Demucs, en `MUSICA/` de 21-11): funk liviano, banda de la voz 6,4 dB bajo el total → −18 dB bajo la voz con hueco de EQ. Desde 7,0 s del tema (los primeros 6 s son más flojos). Aprobado en J.
 
+- *Gimme that Groove!* (Mixkit 872, instrumental): usada en K (desde 8,042 s) y M (desde 12 s, banda de voz 11,7 dB bajo el total → −16 dB bajo la voz con EQ −4). Aprobada en las dos; no repetirla en piezas seguidas.
+
 Para los próximos: buscar en Motion Array o en Pixabay Music (género funk, "Editor's Choice") "funk", "funky groove", "corporate upbeat": 100–120 BPM, sin voces. **`Bounce Me Brother` de `{MUSICA}/` no** (rechazado por el editor en 21-12: "no utilices ese tema, buscá uno estilo funk por tu cuenta"); el resto de `{MUSICA}/` (cinemático, trap, clásica) tampoco va con ROC.
 
 ## SFX (`{SFX}/`)
