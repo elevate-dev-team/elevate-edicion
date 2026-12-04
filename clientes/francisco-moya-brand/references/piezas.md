@@ -45,3 +45,24 @@ Base: `{CARPETA_CLIENTE}/01 REELS/2026/`. Todas 1080×1920, 25 fps. Análisis 20
 - Audio: voz −12,7 LUFS (LRA 3,3 → 1,3), música −25, master −11,0 LUFS / −1,4 dBTP. Transiciones sin SFX (pedido del editor).
 - Portada horizontal aprobada (2026-10-26): `PORTADA/24-10 FM VSL webinar 2.jpg`, frame de `VIDEOS/DJI_20261022_111858_181_video.MP4` a 3:22,5, "ESTÁS A PUNTO DE / **RESERVAR** / TU LUGAR" (golpe amarillo) a la izquierda de Fran.
 - Segunda portada aprobada (2026-10-26): `PORTADA/24-10 FM VSL webinar 2 - Como vender 2 o 3 propiedades.jpg`, frame del original a 0:25,43 (de frente, sonrisa suave; el editor la prefirió a la pose pensativa con la mano en el mentón), "¿CÓMO LOGRAR VENDER / **2 O 3** / **PROPIEDADES** / POR MES?".
+
+## FM Carrusel "14 propiedades vendidas" — carrusel de caso de éxito 1080×1350 (6 placas) ★ primer carrusel aprobado
+`02 CARROUSEL/11 NOVIEMBRE/FM Carrusel inmobiliario/` (proyecto HTML en `proyecto/`, salida en `PLACAS v1/`) · material en `08-11 FM Carrusel 14 ventas/` · aprobado 2026-11-20 tras una ronda de correcciones.
+1. Tapa: Fran sonriendo en la terraza (IMG_4550, foto al 156 % anclada arriba) — "**14** PROPIEDADES / VENDIDAS EN / UN SOLO MES." + itálica "Así se ve el resultado cuando una clienta trabaja" + pastilla "con mentalidad de **dueña de negocio**" + flecha.
+2. Vista aérea de Tampa (IMG_5525) — "PIENSA COMO / DUEÑA DE NEGOCIO." + línea + bajada.
+3. Costanera con grúa (IMG_9235) — "TRABAJA A" + pastilla grande "LARGO PLAZO." + bajada.
+4. Reunión de equipo (IMG_3005) — "SABE QUE NO PUEDE / HACER TODO **SOLA.**" + línea + bajada (equipo, delega, la mejor atención en Bold). Primero fue un video de Fran yendo al auto con la patente difuminada; Tomi lo cambió por esta foto.
+5. Video de la fuente del parque (IMG_9220.MOV, recorte y=120, 0–5 s, **5.mp4**) — pastilla "TIENE CLARO" + "SU PORQUÉ." gigante + bajada.
+6. Fran jugando al pool (IMG_5829, 116 % anclada arriba) — pregunta arriba con "RESULTADOS ASÍ?" en rojo; abajo "Comentá / "ELEVATE" / y te contamos cómo podemos **ayudarte a conseguirlo** 🚀" + logo Elevate.
+
+## 30-11 FM Carrusel webinar orgánico 1 — carrusel de webinar 1080×1440 (4 placas) ★ primer carrusel de webinar aprobado
+- Ruta: `02 CARROUSEL/11 NOVIEMBRE/30-11 FM Carrusel webinar organico 1/` (fotos sueltas en la raíz, `proyecto/` y `PLACAS v2/`). Referencia de estilo: `Carruseles pauta/` (Orlando, Tampa, Miami).
+- Guion de Tomi, textual y con voseo: tapa "¿Un mes vendés y al siguiente no sabés de dónde va a venir tu próximo cliente?", después "Los referidos no pueden ser tu única fuente de clientes", "¿Qué vas a aprender en esta clase?" (3 puntos) y el cierre "Es momento de dejar de depender de los referidos", con la clase el martes 8/12 a las 7 PM (Miami).
+- Fotos: el skyline de Miami desde el malecón (IMG_9235) en la tapa y Fran sonriendo frente a la rueda de Bayside (IMG_9217) en el cierre.
+- Revisión: la v1 llevaba textos míos. La v2 tomó el guion, y se le sumó "LINK EN LA BIO" debajo del botón. Aprobado 2026-11-30. Detalle en SKILL.md §15.
+
+## 02-12 FM Carrusel webinar orgánico 2 — caso de éxito 1080×1440 (5 placas) ★ variante caso de éxito del carrusel de webinar
+- Ruta: `02 CARROUSEL/12 DICIEMBRE/02-12 FM Carrusel webinar organico 2/` (fotos sueltas y `PORTADA.png` en la raíz, `proyecto/` y `PLACAS v1/`).
+- Guion de Tomi, textual: "De depender de los referidos a poner 8 propiedades bajo contrato en 3 meses. La historia de Angélica Medina." → sus dos fuentes (referidos y leads del broker), sin control → construyó un sistema propio de marketing y contenido → 8 propiedades bajo contrato en 3 meses con clientes que no la conocían → masterclass gratuita, martes 8 de diciembre, en vivo por Zoom, 7 PM (Miami).
+- Fotos: PORTADA (Fran y Angélica en el porche) en la tapa y Fran al teléfono frente al río de Miami (IMG_0839) en el cierre. Las otras 6 de la carpeta no se usaron.
+- Aprobado sin correcciones el 2026-12-01. Detalle en SKILL.md §15, "Variante caso de éxito".
