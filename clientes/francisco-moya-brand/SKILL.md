@@ -86,7 +86,7 @@ Natural, sin looks marcados. Fran graba mucho en exteriores luminosos (cielo azu
 | **Selfie / opinión caminando** (11-07) | Casi solo subtítulos + 1 clip pop del tema + acotación meme. Liviano. |
 | **Trend / meme** (10-07) | Texto fijo de trend, plano único, música del trend. Sin subtítulos. |
 | **YouTube / VSL / charla (horizontal)** | Mismo sistema tipográfico en 1920×1080: títulos en la pared libre al costado de Fran, placas, fotos-tarjeta con el material vertical, botón animado si hay CTA. Detalle en la sección 11. |
-| **Pauta de webinar (vertical, por ciudad)** | Selfie a cámara + títulos-golpe + placas blancas con motion + B-roll solo de la ciudad que nombra. **Sin portada.** Detalle en la sección 14. |
+| **Pauta de webinar (vertical, por ciudad)** | Selfie a cámara + títulos-golpe + placas blancas con motion + B-roll solo de la ciudad que nombra. **Sin portada.** Variante orgánica (evento + ciudad, zona hasta y = 1440). Detalle en la sección 14. |
 
 ## 9. Portadas
 Analizadas 2026-10-07 sobre `11-07 FM Argentina` y 5 portadas de mayo (`assets/ref/portadas_mayo.jpg`):
@@ -161,6 +161,26 @@ Aprobada en **15-11 FM Webinar 3 ORL** (2026-11-26, 85,8 s, webinar del martes 8
   - **Cada cliente nombrado** va con su foto o clip (lo pasa el editor) como foto-tarjeta 3:4 de 540×720 sobre blanco, con el nombre en Black MAYÚSCULA gris carbón ~88 px arriba de la tarjeta. Las tarjetas se encadenan sin desenfoque, una por nombre y con un pop cada una, aunque duren 0,6 s. Una foto grupal horizontal va como tarjeta apaisada de 780×513. Testimonio en video (entrevista en un porche): a pantalla completa, acercado a los dos, con "nuestra clienta / NOMBRE" sobre la mesa, sin tapar caras.
   - **Placas de resultado**: "en solo 4 meses / **9 PROPIEDADES** / bajo contrato" + una fila de casitas que entran de a una, cada una con su pop.
   - **Todo inserto sobre fondo blanco o negro va CENTRADO en el cuadro (y = 960)**. Corrección del editor, 2026-11-26: la tarjeta arriba y las placas en la mitad superior "no lucen profesionales". Las tarjetas se centran solas. En las placas se centra el bloque completo (título + separación + motion), con el texto en y ≤ 1250, así que el bloque no supera ~580 px: el calendario va al 88 % y las barras a 200 px de alto, con el "x2" al costado. Los subtítulos sobre una tarjeta van arriba de ella, en gris carbón.
+
+- **Variante orgánica (sin ciudad en el hook, evento + ciudad)**: aprobada en **01-12 FM Webinar 2 ORG** (2026-12-04, v3, 90,5 s, webinar del martes 8 de diciembre). Proyecto: `remotion-local/src/fm0112/` (scripts de corte, mezcla y datos en `~/work-fm0112/`, en la máquina de Tomi).
+  - **Es orgánico, no pauta**: la zona segura llega hasta **y = 1440** (no 1250). Los subtítulos van debajo del mentón hasta ese límite. **Sin portada**, igual que las pautas.
+  - **Crudo único** en selfie. Fran cuenta una experiencia ("hicimos un evento… fueron 150 realtors") y lleva al webinar. No hay hook por ciudad. Se arranca en la primera sílaba ("Hicimos un evento").
+  - **Inserts: como máximo 4 de la carpeta del evento y 4 de la ciudad** (pedido del editor), bajados del Drive del equipo, más el clip que cambie el editor. Si Fran nombra la ciudad (acá "hora Miami"), los de ciudad son solo de esa ciudad.
+  - **Pastilla del calendario**: si Fran dice "hora Miami" sin la hora, va **solo "HORA MIAMI"**. Nunca se inventa la hora.
+  - **Motion en las 7 placas** (gris carbón sobre `#FDFDFD`; negra `#222` para "el estándar está MUY BAJO"):
+    - casitas con signo de pregunta ("iba a vender en los PRÓXIMOS MESES");
+    - chat esperando con tic de reloj ("entre MÁGICAMENTE");
+    - contador +0 → 100 → 200 ("teniendo más de");
+    - barra blanca que cae con flecha;
+    - calendario "8 DE DICIEMBRE" + pastilla;
+    - barras 2026 → 2027 con check ("DUPLICAR");
+    - casitas "+1" ("+4 OPERACIONES en los próximos 100 días").
+    
+    Sobre Fran, "1 2 3 4 / PROPIEDADES" con los números entrando de a uno.
+  - **Rotoscopia del hook** ("hicimos un / **EVENTO**" detrás del pelo): el recorte tiene que seguir **el mismo zoom y desenfoque de la transición** que el plano de abajo. Si no, en los 3 cuadros previos al primer inserto queda un Fran nítido con un aro sobre el fondo borroso (corrección del editor, 2026-12-04: "se nota la rotoscopia"). La máscara de `limpiar_mascara.py` viene dilatada 25 px: para el recorte, erosionarla ~21 px y suavizar el borde (blur 2 px). Así el pelo pisa las letras sin borde de fondo.
+  - **Cortes**: revisar con energía (o Whisper) **el final de cada tramo**, no solo las uniones. La alineación MMS puede comprimir el final de una frase: acá "próximos cien días" quedó en 0,3 s y el tramo cortaba "días" a la mitad. Corrección del editor: "siempre tenés que dejarlo hasta que termine de hablar".
+  - **Voz**: el editor la mejora. Se le pasa la voz cruda montada (WAV 48 kHz 24 bit, misma duración que el video) y vuelve sin desfase. Va por `voz_cadena.py … mejorada`: −25,6 → −13,7 LUFS, retraso 0 ms.
+  - **Música**: `musica_corporativa.py`, 13 dB bajo la voz (−13,7 / −26,7 LUFS), 82 SFX. **Master**: la voz de esta cadena trae los picos muy densos, y `alimiter` solo se comía toda la ganancia (+2,4 dB → +0,1 LU). Se llegó a −11 LUFS con `volume=3.5dB,aresample=192000,asoftclip=type=quintic:threshold=0.75:output=1,alimiter=limit=0.84:attack=5:release=150:level=disabled,aresample=48000`. Los agudos no subieron respecto del total.
 
 ## 15. Carruseles de webinar (estilo "Carruseles pauta", Instagram, 1080×1440)
 Aprobado en **30-11 FM Carrusel webinar orgánico 1** (2026-11-30, `{CARPETA_CLIENTE}/02 CARROUSEL/11 NOVIEMBRE/30-11 FM Carrusel webinar organico 1/PLACAS v2/`, vista en `assets/ref/carrusel_webinar_organico.jpg`). Sale de los 3 carruseles de pauta del webinar (`02 CARROUSEL/11 NOVIEMBRE/Carruseles pauta/` Orlando, Tampa y Miami, 5 placas cada uno), que son la referencia de estilo. Es otra familia: no es la de caso de éxito (§12, rojo y MAYÚSCULA), ni la de tendencia (§13), ni la de los reels.
