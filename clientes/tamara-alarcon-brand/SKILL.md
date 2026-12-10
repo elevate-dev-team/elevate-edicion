@@ -140,6 +140,7 @@ Analizadas (2026-10-22) en `{CARPETA_CLIENTE}/01 REELS/*/PORTADA/`: 05-10 "Así 
 - **Portada sin Tamara** (05-11, pedido del usuario): la de Tamara con anteojos de sol "no convenció" y Tomi mandó una foto de stock (mazo de juez sobre mesa de madera con libros y balanza). Mismo lockup, texto en la mitad de arriba del cuadrado (y 640–808) y el objeto abajo, dentro del cuadrado; todo lo de arriba del objeto desenfocado (7 px) bajo el degradé café (alfa 0,86 arriba → 0 en y ≈ 1020) y el objeto con +16 % de luz. Si el stock trae textos de otro idioma (lomos con caracteres orientales), que queden ilegibles. Script en `PROYECTO/portada/portada_mazo.py` del video. Con 2 líneas, la Bold apoya 10 px sobre la tinta del golpe (la tilde de la Ú), no sobre las mayúsculas.
 - Ejemplo aprobado: 13-10 "El equipo / **DETRÁS** / de cada casa" — Johanna cruzando la puerta (cuadro del video con zoom 1,35), Gibson Bold 80 blanco + Gibson Heavy 156 café con contorno blanco de 11 px; las colas de "equipo" quedan 6 px sobre el contorno y "de cada casa" 8 px debajo; texto en y 520–798, a 31 px del pelo.
 
+- **Portada con foto del tema, sin Tamara** (14-12 "Steel frame en barrio cerrado", elegida por Tomi entre 4 opciones: 2 de Tamara y 2 con fotos de Pexels): foto horizontal de una casa con estructura de steel frame en un barrio (Pexels 40252144) al alto completo y recortada en 9:16, bajada 90 px con espejo arriba; golpe **STEEL FRAME** Gibson Heavy 150 café `#3A332E` con contorno blanco de 11 px + "en barrio cerrado" Bold 80 blanca 8 px debajo, texto en y 600–780; la estructura debajo, con +12 % de luz; cielo desenfocado (6 px) bajo el degradé café. Para temas de obra o producto, ofrecer al menos 2 portadas con foto del tema además de las de Tamara. Script en `PROYECTO/portada/portada.py` del video (modos A–D).
 ## 6. Referencias aprobadas (REFERENCIA, no fórmula)
 
 ### A. Educativo corto — `11-10 TA Qué es la financiación directa` (22 s)
@@ -173,6 +174,12 @@ Analizadas (2026-10-22) en `{CARPETA_CLIENTE}/01 REELS/*/PORTADA/`: 05-10 "Así 
 ### G. Educativo exterior con motion en el cielo — `05-11 TA Qué protege la ley de vivienda` (19,7 s)
 - 3 tomas en un banco de un parque (anteojos de sol, micrófono en la mano), versión corta del guion: hook / excepciones / CTA "Guardá esta información". Punch-ins en el hook (4 planos de una toma) y uno en el corte interno del cuerpo; B-roll del banco propio (firma, planos con dólares, planos de reforma).
 - Motion en el cielo (ver "Motion de marca"); light leaks en "Pero hay excepciones" y en el CTA, zoom/whip en el resto; 26 SFX. Voz original con `voz_cadena.py` por toma (sin Adobe); imagen adelantada 2 cuadros (sincronía del iPhone). Portada con la foto del mazo. Aprobado 2026-11-25.
+
+### I. Educativo a cámara con mito y motion — `14-12 TA Steel frame en barrio cerrado` (39,1 s)
+- 6 tomas a la mesa con cortinas blancas, micrófono en la mano; dijo una versión propia del guion (agregó "se elimina todo uso de agua salvo en fundaciones y plateas"; se dejó). El mito del hook ("no se puede construir en seco") va en blanco y negro con punch.
+- Títulos con barra café: BARRIO CERRADO bajo el mentón (pelo muy alto), SE PUEDE y DIFERENCIA arriba de la cabeza; STEEL FRAME / está permitido, PREFABRICADAS tachado, EN EL LOTE y REGLAMENTO centrados sobre el stock. Motion bajo el subtítulo: casa EN SECO ✕ → ✓, cronómetro MÁS RÁPIDO, gota tachada, píldoras FUNDACIONES / PLATEAS, tres casitas en "cada barrio", burbuja en el CTA.
+- Stock Pexels de obra en seco (perfiles galvanizados, atornillador, estructura en el lote), módulos prefabricados desde un dron y un albañil con ladrillos para "tradicional".
+- Voz original con `voz_cadena.py` por toma; música *Running Out of Time* (Mixkit 77) a −16 dB bajo la voz; 5 light leaks y 39 SFX; imagen adelantada 2 cuadros. Render en 2 tramos (el render completo fallaba con poco disco). Portada con foto del tema (ver §5). Aprobado 2026-12-10 ("quedó excelente").
 
 ## 7. Ideas que pueden sumar (opcionales)
 - Rotoscopia en el gancho cuando el fondo lo permita.
