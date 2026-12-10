@@ -220,6 +220,12 @@ Carpeta: `{CARPETA_CLIENTE}/02 CARROUSEL/<NN Mes>/<DD:MM REJ CARRUSEL Título>/`
   - 02: interior de Narvaja + "**CORDÓN**" + "Cerca de **Parque Rodó, 18 de Julio** y las **facultades**."
   - 03: interior de Propios + "**PARQUE BATLLE**" + "Sobre **8 de Octubre**, a minutos de **Tres Cruces**, el **Hospital Militar** y las **facultades**." Las dos zonas van con el mismo cuerpo de título, el que entra con PARQUE BATLLE en 912 px.
   - 04: SUM de Propios arriba y franja verde con "**Contanos en comentarios** cuál elegirías y por qué." (ExtraBold 80).
+- **Referencia: ** (aprobado 2026-12-10; , ), un caso con pasos:
+  - 01: interior de Narvaja (el 03 de la web) + "De alquilar a **pagar su propio apartamento,**" (ExtraBold 76, la segunda parte en amarillo) + "y hoy te contamos cómo." (Medium 52).
+  - 02, **caso con filas ANTES / HOY**: foto de obra arriba más baja (640 px; Pexels 5505119, grúas sobre un edificio de ladrillo y hormigón). Antetítulo "Lucía · caso típico" en SemiBold 34 amarillo y "Ese fue el cambio de Lucía." en ExtraBold 66. Las etiquetas van en Black 34 en una columna de 170 px: ANTES en blanco al 60 % y HOY en amarillo. Las separa una línea crema fina y el texto va en Medium 48, con "**en cuotas**" en amarillo. Si la persona del caso no tiene foto, se ilustra lo que dice (la obra).
+  - 03, **placa de solo texto con pasos**: "**LA CLAVE**" en Black 112 amarillo con una raya amarilla debajo, y los puntos "01" / "02" en ExtraBold 90 amarillo con el texto en Medium 54 (lo clave en Bold y "en cuotas" / "contra entrega" en amarillo), con el bloque centrado en la placa.
+  - 04: interior de Propios (xref 61) + "¿Querés saber cómo / quedaría tu plan de pago?" (ExtraBold 68, cortado a mano para que no quede "pago?" solo) + "**Escribinos.**" en ExtraBold 84 amarillo.
+  - **Placas 1 y 4:** no repetir el mismo render; se alternan Narvaja y Propios.
 
 ## 13. Al cerrar cada video
 Seguir la regla 11 de la base: las correcciones que sean gusto de Reji se agregan acá (con fecha y video de origen); las que valen para todos van al coordinador.
