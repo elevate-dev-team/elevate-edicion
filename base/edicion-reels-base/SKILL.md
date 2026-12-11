@@ -21,6 +21,7 @@ Las skills se comparten entre editores (repo `elevate-edicion`) y cada uno guard
 - **Al empezar cualquier tarea, leer `config.json`.** Si no existe, cargar la skill `configuracion-inicial` antes de seguir.
 - Una clave en `null` o una ruta que no existe significa que **ese editor no tiene ese recurso**. No es un error: avisarle y usar una alternativa (otra biblioteca configurada, material propio del cliente, motion en lugar de stock), nunca inventar una ruta. Si una skill de cliente menciona un archivo puntual (una canción, una pieza de referencia) que el editor no tiene, decírselo y pedirle algo equivalente.
 - Las skills se referencian como `~/.claude/skills/<skill>/`. Nunca escribir en una skill rutas absolutas de una máquina puntual: siempre marcadores.
+- **Con poco disco el render de Remotion se corta a mitad** (LUL 01-11, 2026-12-11, 12 GB libres): "Failed to fetch … Chrome rejecting the request because the disk space is low". Con `--public-dir` chico no alcanzó. Se resolvió con `remotion bundle … --out-dir=<carpeta>` y renderizando ese bundle **por tramos** de 300–400 cuadros (`--frames=0-399`, …), que se unen con `ffmpeg -f concat -c copy`. Cada tramo arranca con la caché de Chrome vacía. Después, verificar que el total de cuadros sea el mismo y que no haya cuadros negros. Ojo: con `| tail` el comando puede terminar en 0 aunque el render haya fallado; comprobar que el mp4 exista.
 
 ## 1. Márgenes de seguridad de redes sociales
 En 1080×1920, todo texto, subtítulo, gráfico, logo o dato va dentro de la zona segura:
