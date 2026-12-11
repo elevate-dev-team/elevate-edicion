@@ -68,10 +68,10 @@ Patrón común de los tour house: gancho a cámara frente a la propiedad con el 
 - CTA: zoom 1,15→1,38× anclado a los ojos, "que te **TASEMOS** tu casa" bajo el mentón y "**ESCRIBINOS**" al final.
 - Audio: la voz pega picos fuertes en hook y CTA (el limitador trabaja 6–7 dB) y quedan ~1 dB debajo del cuerpo: se emparejan por toma en la mezcla (cuerpo −0,9 dB, CTA +0,8 dB) → las tres en −14 LUFS.
 
-## I. Pauta casa para refaccionar — Adrogué, USD 85.000 (48 s, 30 fps) · aprobado 2026-11-25
+## I. Pauta casa para refaccionar — Adrogué, USD 85.000 (47 s, 30 fps) · aprobado 2026-11-25; v2 aprobada 2026-12-11
 `11 NOVIEMBRE/01-11 LUL Título pendiente/` · música *Funkee Monkeee* (Mixkit 1140, desde 4,512 s) · Remotion `PROYECTO/Video.tsx` + `edl.ts` · mezcla `PROYECTO/mezcla.py`
 - Material sin guion: hook a cámara frente a la casa (IMG_9386), 3 tomas de off con la imagen en negro (1080p24, solo voz) y CTA junto al portón lateral (IMG_9390), todo 4K60 HDR → SDR con `avconvert -p Preset3840x2160`. 8 tomas mudas de la casa (fachada con el cartel LAUDANI & CIA, recorrido interior, galería, patio, lavadero).
-- Estructura: hook 4,9 s → off 39,5 s (dirección, lote, ambientes, "necesita una refacción integral", 4 posibilidades, precio) → CTA 3,9 s. Voz cortada al habla (uniones de 0,12–0,17 s).
+- Estructura (v2, la que vale): hook 4,9 s → **precio y "se escuchan ofertas" 5–9 s** (sobre el patio con la casa; antes iba al final) → off (dirección, lote, ambientes, "necesita una refacción integral", 4 posibilidades) → CTA 3,9 s. El cuerpo se corrió 4,0 s exactos (8 tiempos a 120 BPM), así los cortes siguieron en la grilla. Voz cortada al habla (uniones de 0,12–0,17 s).
 - Hook: "¿Y si te **dijera**" / "que esta **CASA**" (caja) / "en **ADROGUÉ**" (índigo) → punch 1,07 → 1,18× en "puede" y el título **arriba de la cabeza** (bajo el alero): "puede transformarse en" / "**MUCHO MÁS**" / "de lo que **ves**".
 - Off con motion: ver §7 de la skill (pin, ruta, lote, ambientes, pasos 1–4, precio + sello). Cortes del B-roll en la grilla de 0,5 s (la lista de ambientes, en medios tiempos).
 - CTA: zoom 1,06 → 1,16× y punch a 1,30 → 1,38× en el corte de "escribinos"; "**ESCRIBINOS**" / "y vení a **CONOCERLA**" bajo el mentón.
