@@ -203,21 +203,22 @@ Analizadas (2026-10-22) en `{CARPETA_CLIENTE}/01 REELS/*/PORTADA/`: 05-10 "Así 
 - 2026-11-25 (05-11) — Video aprobado sin correcciones. La portada con Tamara (anteojos de sol) no convenció: va la foto del mazo que mandó Tomi, mismo texto.
 - 2026-11-26 (14-11) — Motion de la columna a la derecha de Tamara movido debajo de los subtítulos (centrado, flecha horizontal). Portada de Tomi (golpe con degradé beige→plateado). Voz mejorada de Tomi. Aprobado.
 - 2026-10-22 (13-10) — Fuentes: **Gibson + Amandine**, no Montserrat. Nombres en enumeración sin silencios largos. Rótulo de nombre separado de los subtítulos. Nombrar a quien no tiene clip ("JOHA Y RO"). Cierre con B-roll y no con Tamara. Portada con golpe café de contorno blanco (como CANNING).
-- 2026-12-01 (carrusel 01-12) y 2026-12-07 (carrusel 07-12) — Carruseles aprobados sin correcciones: sistema en §9.
+- 2026-12-01 (carrusel 01-12), 2026-12-07 (carrusel 07-12) y 2026-12-15 (carrusel 15-12) — Carruseles aprobados sin correcciones: sistema en §9.
 
 - 2026-12-11 (12-12) — Estructura: un clip de casa vacía flojo, `Agente Bienes Raices.mp4` ("lo hemos usado muchísimo") y una familia con realtor ("se ve bastante más falsa") se reemplazaron; ante un stock repetido o poco creíble, va una placa con la paleta de Tamara. El acabado se aprobó sin correcciones ("Excelente"); solo se cambió la voz por la mejorada.
 
 ## 9. Carruseles (4:5, 1080×1350)
-Dos aprobados sin correcciones: **01-12 "Compraste el lote / 5 cosas antes de empezar la obra"** (8 placas) y **07-12 "Construir por etapas / cómo funciona la financiación por avance de obra"** (9 placas). Se arman en HTML y se renderizan con Chrome headless; plantilla en `assets/carrusel/build_ejemplo_0712.py` (el original de cada pieza queda en su `PROYECTO/build.py`).
+Tres aprobados sin correcciones: **01-12 "Compraste el lote / 5 cosas antes de empezar la obra"** (8 placas), **07-12 "Construir por etapas / cómo funciona la financiación por avance de obra"** (9 placas) y **15-12 "Te pasaron un presupuesto “llave en mano”"** (4 placas, el formato corto). Se arman en HTML y se renderizan con Chrome headless; plantillas en `assets/carrusel/build_ejemplo_0712.py` (largo, con placa puente y cierre) y `build_ejemplo_1512.py` (corto, CTA en la última placa) (el original de cada pieza queda en su `PROYECTO/build.py`).
 
 ### Sistema
 - **Fondo:** foto a sangre (`object-fit: cover`) + velo cálido (`rgba(232,200,170,.10)` en soft-light) + degradé café `rgba(58,40,29,…)` arriba (0,62 → 0) y abajo (0 → 0,62). Sin placas lisas.
 - **Portada:** antetítulo Gibson **SemiBold** blanco MAYÚSCULA (84–100 px) + golpe Gibson **Heavy** MAYÚSCULA gigante (180–250 px, interlineado 0,86–0,9) en degradé blanco → `#F3ECE5` → beige `#D2C3B7` con sombra café; debajo, la bajada en pastilla café al 84 % (Gibson Regular 50–54 px, clave en Bold beige). Todo centrado. Si el golpe no entra en un renglón, se parte en dos antes que achicarlo ("POR / ETAPAS").
 - **Placa interna:** arriba a la izquierda (x 90, y 150) un **círculo beige de 132 px** con el número en Heavy café 84 px; debajo el título en Heavy MAYÚSCULA 88–92 px (2–3 renglones, interlineado 0,96, interletrado −0,02 em) en el mismo degradé. Abajo (a 200–220 px del borde), el texto en **caja café `rgba(70,47,34,.84)`**, radio 30, márgenes de 90 px: Gibson Regular 46 px blanco con las **claves en Bold beige**.
 - **Placas sin número** (introducción, antes de la lista): el círculo lleva un **ícono de línea café** (escalera, capas, tilde) en lugar del número. La etiqueta "BONUS" va en pastilla beige.
-- **Listas dentro de la caja** (07-12, las etapas de obra): columna de ítems en Bold beige 48 px con un punto beige cada uno, unidos por una línea fina; filete y una línea de cierre en Regular.
+- **Listas dentro de la caja** (07-12, las etapas de obra): columna de ítems en Bold beige 48 px con un punto beige cada uno, unidos por una línea fina; filete y una línea de cierre en Regular. Si la lista **no es una secuencia** (15-12, lo que se olvida en un presupuesto: placares por dentro, iluminación, nivelación, riego, parquización, cerco), van los puntos **sin la línea** que los une, en Bold 44 px con renglones de 60 px. Siempre una columna: en dos, "Nivelación del terreno" no entra y se parte.
 - **Placa puente** (07-12, "ANTES DE FIRMAR, / HACÉ 3 PREGUNTAS"): centrada, armada como la portada (antetítulo SemiBold + golpe Heavy 150 px), con velo café en toda la placa.
 - **Flecha:** círculo beige de 104 px abajo a la derecha (a 70 px de los bordes) en todas menos la última.
+- **Carrusel corto (15-12, 4 placas):** portada + 3 placas numeradas 1–3 con el título que trae el guion ("El precio", "Lo que se suele olvidar", "Plazos y materiales"). Si la portada tiene antetítulo largo ("TE PASARON UN PRESUPUESTO"), va en SemiBold 66 px en un renglón y el golpe en Heavy 176 px con `white-space: nowrap` en dos renglones ("“LLAVE / EN MANO”"); a 200 px se parte en tres y tapa la foto. El resto del gancho ("para tu lote. Antes de firmar, fijate bien **qué entra en ese precio y qué no…**") va en la pastilla café abajo. **Sin placa de cierre aparte:** la última placa numerada lleva el CTA dentro de la misma caja, después de un filete ("Si estás pensando en construir en el corredor, **escribime.**"), con la caja 130 px sobre el borde y sin flecha.
 - **Cierre:** caras arriba, texto abajo sobre degradé café fuerte (hasta 0,9): frase o pregunta en Heavy con degradé (88–96 px) + caja café con el CTA ("Pedime asesoramiento.", "Preguntame esto antes, no después."). La pastilla beige "GUARDALO PARA CUANDO LO NECESITES" arriba solo si está en el guion.
 - Sin logo. Texto tal cual el guion, voseo rioplatense; solo se ajusta la mayúscula inicial.
 
@@ -226,6 +227,9 @@ Dos aprobados sin correcciones: **01-12 "Compraste el lote / 5 cosas antes de em
 - La caja y el título **no tapan caras**: encuadrar con `object-position` o `transform: scale()` para que ojos, nariz y boca queden en el hueco entre el título y la caja; si hace falta, título en 3 renglones angostos y la caja 20 px más abajo.
 - Marcas y textos de otro idioma en la foto (bolsas de cemento, contratos): sacarlos del cuadro o dejarlos ilegibles bajo el velo.
 - No repetir fotos entre carruseles seguidos.
+- Objetos con color fuera de la paleta (el llavero verde de la portada 15-12): bajarlo en el CSS de la foto con `filter: saturate(.45) sepia(.25)`.
+- Fotos del 15-12: llavero en mano (29094497), mano con calculadora sobre planos (5921494), jardín con arbustos (37639780), obrero con hormigonera en obra de ladrillo (6082416). Un patio de tierra entre casas de siding (11018246) servía para "lo que se olvida", pero se lee yanqui: se descartó.
+- Las miniaturas para elegir bajan con curl de `images.pexels.com` solo con user-agent de navegador (sin él, 403).
 
 ### Entrega
 `EXPORT/1.png … N.png` + zip con el nombre de la carpeta, `IMAGENES/` con las fotos usadas, `PROYECTO/build.py` + `vista_general.jpg`. Renderizar con `/usr/bin/python3 build.py`; Chrome toma Gibson del sistema con `local('Gibson-Heavy')` (tiene que estar activada en Adobe Fonts).
