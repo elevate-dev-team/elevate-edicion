@@ -141,6 +141,8 @@ Analizadas (2026-10-22) en `{CARPETA_CLIENTE}/01 REELS/*/PORTADA/`: 05-10 "Así 
 - Ejemplo aprobado: 13-10 "El equipo / **DETRÁS** / de cada casa" — Johanna cruzando la puerta (cuadro del video con zoom 1,35), Gibson Bold 80 blanco + Gibson Heavy 156 café con contorno blanco de 11 px; las colas de "equipo" quedan 6 px sobre el contorno y "de cada casa" 8 px debajo; texto en y 520–798, a 31 px del pelo.
 
 - **Portada con foto del tema, sin Tamara** (14-12 "Steel frame en barrio cerrado", elegida por Tomi entre 4 opciones: 2 de Tamara y 2 con fotos de Pexels): foto horizontal de una casa con estructura de steel frame en un barrio (Pexels 40252144) al alto completo y recortada en 9:16, bajada 90 px con espejo arriba; golpe **STEEL FRAME** Gibson Heavy 150 café `#3A332E` con contorno blanco de 11 px + "en barrio cerrado" Bold 80 blanca 8 px debajo, texto en y 600–780; la estructura debajo, con +12 % de luz; cielo desenfocado (6 px) bajo el degradé café. Para temas de obra o producto, ofrecer al menos 2 portadas con foto del tema además de las de Tamara. Script en `PROYECTO/portada/portada.py` del video (modos A–D).
+- **Casa de stock con el lockup de Tamara** (12-12 "Vender una casa / **ALQUILADA**", aprobada): Tomi eligió la opción con foto de casa y pidió el estilo de la portada con Tamara ("combina esos dos estilos"). Casa moderna nítida abajo, cielo convertido en degradé café, Bold blanca arriba + golpe Heavy en degradé blanco → beige **sin contorno**; texto en y 575–764. El cielo se enmascara por color: un degradé o desenfoque parejo se come el techo. Script en `PROYECTO/portada/portada.py` del video.
+
 ## 6. Referencias aprobadas (REFERENCIA, no fórmula)
 
 ### A. Educativo corto — `11-10 TA Qué es la financiación directa` (22 s)
@@ -181,6 +183,13 @@ Analizadas (2026-10-22) en `{CARPETA_CLIENTE}/01 REELS/*/PORTADA/`: 05-10 "Así 
 - Stock Pexels de obra en seco (perfiles galvanizados, atornillador, estructura en el lote), módulos prefabricados desde un dron y un albañil con ladrillos para "tradicional".
 - Voz original con `voz_cadena.py` por toma; música *Running Out of Time* (Mixkit 77) a −16 dB bajo la voz; 5 light leaks y 39 SFX; imagen adelantada 2 cuadros. Render en 2 tramos (el render completo fallaba con poco disco). Portada con foto del tema (ver §5). Aprobado 2026-12-10 ("quedó excelente").
 
+### J. Educativo a cámara con caso real y motion — `12-12 TA Vender una casa alquilada` (43,1 s)
+- 6 tomas a la mesa con cortinas blancas, micrófono en la mano; historia de Laura → Código Civil → consejo → CTA. Tamara dice su propia versión del guion y se deja.
+- Títulos **bajo el mentón** (el pelo llega a y ≈ 310 y no entran arriba): NADA / el contrato sigue en blanco y negro con punch, CÓDIGO CIVIL / y Comercial. Sobre stock, centrados: VACÍA, PACTADO, PRIMERA VISITA. VACÍA necesitó 0,3 s más de B-roll para leerse; la voz no se movió.
+- **Placas de paleta en lugar de stock gastado o falso** (pedido de Tomi): lino con grano y viñeta + ícono café + Light + golpe con barra. "apareció un COMPRADOR" (casa + persona) y "el inquilino SE QUEDA / hasta que finalice el contrato" (persona dentro de la casa, barra que se llena hasta el contrato). Código: `PROYECTO/Placas.tsx` del video.
+- Motion bajo el subtítulo, **solo íconos en discos**: casa EN VENTA, inquilino con "?", libro del Código, casa con llave → contrato con check, llave del locador, llave ⇄ cartel de venta, burbuja en el CTA. El rótulo de un ícono no repite la palabra que ya dice el subtítulo; sobre la blusa blanca o papeles, la palabra clave en beige se pierde: usarla en muy pocas.
+- Voz: Tomi la mejoró con Adobe (`VOZ/AUDIO MEJORADO.wav`, desfase 0) → `voz_cadena.py … mejorada` (−12,8 LUFS). *Uplifting Bass* (Mixkit 726) desde 9,45 s (el arranque lleno cae en el primer cambio de bloque), a −16 dB bajo la voz y +6 dB en la música del hook, que es la parte suave del tema. 5 light leaks, 48 SFX, imagen adelantada 2 cuadros. Aprobado 2026-12-11.
+
 ## 7. Ideas que pueden sumar (opcionales)
 - Rotoscopia en el gancho cuando el fondo lo permita.
 - Prueba social: material de firmas o entregas reales antes que stock.
@@ -195,6 +204,8 @@ Analizadas (2026-10-22) en `{CARPETA_CLIENTE}/01 REELS/*/PORTADA/`: 05-10 "Así 
 - 2026-11-26 (14-11) — Motion de la columna a la derecha de Tamara movido debajo de los subtítulos (centrado, flecha horizontal). Portada de Tomi (golpe con degradé beige→plateado). Voz mejorada de Tomi. Aprobado.
 - 2026-10-22 (13-10) — Fuentes: **Gibson + Amandine**, no Montserrat. Nombres en enumeración sin silencios largos. Rótulo de nombre separado de los subtítulos. Nombrar a quien no tiene clip ("JOHA Y RO"). Cierre con B-roll y no con Tamara. Portada con golpe café de contorno blanco (como CANNING).
 - 2026-12-01 (carrusel 01-12) y 2026-12-07 (carrusel 07-12) — Carruseles aprobados sin correcciones: sistema en §9.
+
+- 2026-12-11 (12-12) — Estructura: un clip de casa vacía flojo, `Agente Bienes Raices.mp4` ("lo hemos usado muchísimo") y una familia con realtor ("se ve bastante más falsa") se reemplazaron; ante un stock repetido o poco creíble, va una placa con la paleta de Tamara. El acabado se aprobó sin correcciones ("Excelente"); solo se cambió la voz por la mejorada.
 
 ## 9. Carruseles (4:5, 1080×1350)
 Dos aprobados sin correcciones: **01-12 "Compraste el lote / 5 cosas antes de empezar la obra"** (8 placas) y **07-12 "Construir por etapas / cómo funciona la financiación por avance de obra"** (9 placas). Se arman en HTML y se renderizan con Chrome headless; plantilla en `assets/carrusel/build_ejemplo_0712.py` (el original de cada pieza queda en su `PROYECTO/build.py`).
