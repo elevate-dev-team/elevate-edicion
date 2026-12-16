@@ -1,0 +1,75 @@
+---
+name: maria-jose-velazquez-brand
+description: Identidad visual para video de María José "Majo" Velázquez (MJV), Realtor colombiana en el suroeste de Florida (Naples, Estero, Lehigh Acres, Fort Myers; broker Mato Realty; host de Airbnb; USD, español neutro). Montserrat con contraste de pesos (SemiBold blanco en los subtítulos de 1–3 palabras, Black coral en la palabra clave, golpes y precios, interletrado e interlineado apretados) y Playfair Display Italic en arena como acento para la frase emocional y su nombre (eco de su firma en cursiva), placas navy noche, cajas de datos en azul Mato, paleta Gulf navy + coral (navy #0E1B3D, azul Mato #1F3B8C, arena #F2E8DA, coral #F26B5B, blanco), sin dorado para no confundirla con los otros realtors de Florida. Identidad propuesta el 16-12-2026 sin piezas aprobadas todavía: la primera edición la termina de definir. Se usa junto con la skill edicion-reels-base (reglas obligatorias). Usar SIEMPRE que se edite, subtitule, anime o diseñe cualquier pieza de María José Velázquez / Majo Velasquez / MJV / bienesyraicesflorida (reels, pauta de propiedades, portadas, carruseles), o cuando el usuario diga "editá el video de Majo", "video de MJV", "con la marca de Majo", aunque no mencione la skill.
+---
+
+# María José "Majo" Velázquez (MJV) — Marca para video
+
+Reglas obligatorias (márgenes, cara, audio, fin al terminar de hablar, revisión): skill **`edicion-reels-base`**, siempre. Portadas: **`portadas-reels`** + la sección 5 de esta skill. Acá va solo lo propio de la clienta.
+
+- Clienta: **María José Velázquez ("Majo")**, Realtor en el **suroeste de Florida** (Naples, Estero, Lehigh Acres, Fort Myers; tel. 239), broker **Mato Realty**, también host de Airbnb. Instagram `@bienesyraicesflorida`. Siglas de archivos: **MJV**.
+- Vocera: ella, a cámara (selfie o trípode, en casa o en el auto) y caminando propiedades.
+- Público y lugar: hispanos que compran, venden o invierten en SW Florida, muchos colombianos. **El stock tiene que parecer de ahí**: casas de una planta con techo de teja y garage, canales, palmeras, golfo, Naples / Cape Coral. Moneda: **USD**.
+- Tono: colombiana, español neutro con tuteo ("tú", "quieres"); usa términos en inglés del rubro (taxes, closing, open house, homestead). Respetarlos en los subtítulos.
+- Carpeta: `{CARPETA_CLIENTE}/` → `01 REELS/<NN Mes>/<DD-MM MJV Título>/` con `VIDEOS/ VOZ/ MUSICA/ PORTADA/ PROYECTO/ RECURSOS/` (hay una plantilla `01 REELS/000/`). Carruseles en `02 CARROUSEL/`, YouTube en `03 YOUTUBE/`, loops en `04 LOOP/`.
+- Identidad de marca: `{CARPETA_CLIENTE}/00 IMAGEN DE MARCA/` (IDENTIDAD.md, paleta PNG de Coolors y Word de tipografías).
+- Logo: no hay logo propio. El de Mato Realty **no** va en los reels salvo pedido.
+
+## 1. De dónde sale la identidad
+No hay manual. Se definió con Tomi el 16-12-2026 mirando su Instagram:
+- Navy porque es el color de **Mato Realty** y ya aparece en sus flyers (SOLD, Open House, Just Listed).
+- **Coral** en vez de dorado porque BGR, AP, ARO e ISM ya usan navy + dorado. El coral sale de su "Just closed".
+- Playfair Italic como eco de su firma en cursiva "Majo Velasquez".
+- Sus subtítulos de hoy (condensadas en mayúscula, cajas violetas, amarillo) **no** se mantienen.
+
+## 2. Tipografía — Montserrat + Playfair Display Italic
+Archivos en `assets/fonts/` (las dos con licencia OFL; también están en Canva). Interletrado −2 % del cuerpo en Montserrat, interlineado de títulos 0,85–0,9 (las líneas casi se tocan).
+
+| Uso | Fuente y peso |
+|---|---|
+| Subtítulo base | Montserrat SemiBold |
+| Palabra clave del subtítulo, cifras, nombres | Montserrat Black |
+| Títulos-golpe / CTA | Montserrat Black |
+| Precio | Montserrat Black (`USD` en SemiBold, más chico) |
+| Bajada, datos chicos | Montserrat Medium |
+| Acento: frase emocional, su nombre | Playfair Display SemiBold Italic |
+
+Playfair nunca va en los subtítulos: solo una frase corta por golpe.
+
+## 3. Color — Gulf navy + coral
+`assets/paleta.png` (con usos) y el PNG de Coolors en `00 IMAGEN DE MARCA`.
+
+| Nombre | HEX | Uso en video |
+|---|---|---|
+| Navy noche | `#0E1B3D` | Placas, fondos, velos parciales, texto sobre arena |
+| Azul Mato | `#1F3B8C` | Cajas de datos, pastillas (zona, m², habitaciones) |
+| Arena | `#F2E8DA` | Fondos claros, acento Playfair, bajadas |
+| Coral | `#F26B5B` | **Solo acento**: palabra clave, precios, subrayado. Nunca de fondo grande |
+| Blanco | `#FFFFFF` | Subtítulos |
+
+## 4. Sistema de texto y acabado (propuesto)
+- **Subtítulos:** 1–3 palabras, Montserrat SemiBold **58–64 px** blanco, minúscula, sombra suave negra 40 % (sin caja). Palabra clave en **Black coral**, máximo una por pantalla. Entrada: pop corto (escala 90→100 % en 4 frames). La posición la manda la base.
+- **Títulos-golpe:** Montserrat Black 110–150 px, blanco o coral, apilados con interlineado 0,85; arriba o abajo una frase en Playfair Italic arena ~70 px ("antes de comprar"). Título *o* subtítulo, no los dos.
+- **Precio y datos:** `USD 385,000` en Montserrat Black coral con contador; datos (3 hab · 2 baños · 1,415 sqft) en pastillas azul Mato con texto blanco Medium.
+- **Su nombre:** "Majo Velasquez" en Playfair Italic arena, solo en presentación o cierre.
+- **Transición de la casa:** whip / zoom-blur corto en los cambios de ambiente y destello cálido suave en el golpe del precio.
+- **Música y SFX:** pop / house tropical suave para redes, corporate cálido para pauta; swoosh en las transiciones, CashMoney en el precio. Niveles: los de la base.
+- **Stock / B-roll:** sus propias propiedades y recorridos primero; si falta, stock de SW Florida (ver arriba).
+
+## 5. Portadas
+Sin portadas propias que analizar todavía (las de su Instagram son frames con subtítulos viejos o flyers de Mato). Propuesta para la primera:
+- Majo recortada con más exposición que el fondo, texto debajo del mentón dentro del cuadrado central.
+- Lockup: frase en Playfair Italic arena chica arriba + golpe en Montserrat Black blanco con la palabra clave en coral; degradé navy abajo.
+- Pauta de propiedad: la casa de fondo, precio en coral.
+Cuando haya 4–5 portadas aprobadas, rehacer esta sección según `portadas-reels` §0.
+
+## 6. Referencias aprobadas (REFERENCIA, no fórmula)
+Todavía ninguna. La primera pieza editada queda acá como "referencia aprobada en curso" con su carpeta, duración y qué funcionó.
+
+## 7. Ideas que pueden sumar (opcionales, a criterio)
+- Pin de mapa de SW Florida (Naples / Estero / Lehigh Acres) en navy con la zona en pastilla azul Mato.
+- Sello "SOLD" / "Just closed" en coral para los cierres, reinterpretando sus flyers.
+- Para contenido de Airbnb / renta corta: placa arena con ingresos en coral.
+
+## 8. Correcciones de la clienta
+(Vacío. Cada corrección que valga solo para Majo va acá con fecha y pieza.)
