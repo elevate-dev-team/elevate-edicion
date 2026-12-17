@@ -212,3 +212,14 @@ Aprobado en **30-11 FM Carrusel webinar orgánico 1** (2026-11-30, `{CARPETA_CLI
   6. **CTA con Fran** (desde y ≈ 380): "MASTERCLASS GRATUITA", la pregunta del guion en Light + ExtraBold ("¿Querés conseguir / **resultados / como Andrea?**"), "ESTE MARTES" + "**8 de diciembre**", la pastilla "En vivo · 7 PM (Miami)" (sin "por Zoom" si el guion no lo dice), el botón "**Inscribite →**" y "LINK EN LA BIO". Fran caminando con el celular en una calle de Miami (IMG_0833): el contenedor de la foto se ensancha (900 px, right −170, posición 90 % 40 %) para correrlo a la derecha, porque la cabeza tocaba "8 de diciembre". Revisar siempre que la fecha no toque la cabeza.
   - Dos placas azules seguidas (4 y 5) se aprobaron: el gráfico distinto alcanza para diferenciarlas.
   - **Herramienta**: `scripts/carrusel_webinar.sh nuevo <carpeta> caso6` (`assets/carrusel-webinar-caso6/`), fotos en `img/portada.jpg` y `img/fran.jpg`.
+
+## 16. Recap de entrevistas del evento (vertical)
+Aprobado en **13-12 FM Recap entrevistas 3** (2026-12-16, v3, 47 s). Referencia: `01 REELS/12 DICIEMBRE/13-12 FM Recap entrevistas 3/RECURSOS/09-12 FM Recap entrevistas 1 REFERENCIA.mp4`. Proyecto: `remotion-local/src/fm1312/` (scripts en `~/work-fm1312/`, en la máquina de Tomi).
+- **Crudos**: entrevistas de pie a asistentes del Boom Minero (DJI con rotación 90°, voz en el canal 2 porque el 1 clipea). Se arma la estructura: el mejor comentario sobre el evento como hook, después los demás, cortados pegados al habla. Una toma fallida se descarta.
+- **B-roll**: solo del Drive del evento (carpeta del Boom Minero, material DJI e iPhone HLG → SDR), cada plano sobre lo que se dice. Subtítulos sobre B-roll donde no pisen caras ni pantallas blancas.
+- **Subtítulos** Montserrat Medium + clave ExtraBold, debajo del mentón; presentación "mi nombre es / **NOMBRE**" en Black cuando la persona se presenta.
+- **Transiciones**: zoom con desenfoque y whoosh en cada corte; zooms suaves en los planos a cámara.
+- **Música**: "The Only One" (Kinone, la de la apertura del evento) por compases, golpe final en la última palabra. Tomi pidió subirla: aprobada a **~11,7 dB bajo la voz** (con 15 dB no se escuchaba).
+- **Voz**: Tomi la mejora. Se le pasa la voz cruda montada en `VOZ/` y vuelve sin desfase; va por `voz_cadena.py … mejorada`.
+- **Sin portada** (Tomi, 2026-12-16: "no hace falta para este video"), igual que las pautas de webinar.
+
