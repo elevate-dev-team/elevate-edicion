@@ -164,7 +164,13 @@ Si el usuario pasa **un solo video ya cortado** o con la estructura resuelta (so
 ## 10. Títulos, transiciones y SFX (obligatorio en el acabado)
 Corrección del usuario (2026-09-30, pauta RIS 20-09): un acabado sin esto está "muy verde".
 
-- **Título O subtítulo, nunca los dos a la vez.** Si un título ocupa la pantalla, el subtítulo se oculta en ese tramo (el título debe cubrir lo que se está diciendo). Excepción: un tag chico informativo (ej. la dirección) puede convivir con subtítulos.
+- **Título O subtítulo, nunca los dos a la vez, y nunca un tramo hablado sin texto** (corrección del usuario, 2026-12-17, FM 15-12 Miami: "siempre que él hable tiene que estar el texto en el video"; el título "lo que REALMENTE me gusta" seguía en pantalla mientras el speaker decía "de Miami es", y esas palabras no tenían subtítulo). Reglas:
+  - Mientras hay un título, el subtítulo se oculta.
+  - El título se va cuando el speaker sigue con palabras que el título no muestra, con al menos ~0,8 s después de su último golpe. Ahí vuelven los subtítulos.
+  - Los subtítulos se ocultan cuadro a cuadro, no por bloque: un bloque que arrancó debajo del título aparece apenas el título sale.
+  - En las placas, el texto cubre todo lo que se dice (renglones de más o una leyenda en el motion).
+  - Antes de renderizar, comprobar por código que ningún cuadro con una palabra alineada quede sin texto (título, subtítulo o placa).
+  - Excepción: un tag chico informativo (ej. la dirección) puede convivir con subtítulos.
 - **Los títulos son composiciones diseñadas y animadas, no una palabra suelta estática**: jerarquía de 2+ niveles (dato grande + contexto chico), mezcla de pesos — **un solo golpe pesado por título**: nunca apilar 2–3 líneas en el peso más pesado (corrección del usuario, 2026-10-07, RIS 03-09: "textos principales muy pesados juntos, queda horrible"); el resto en pesos livianos/medios, animación de entrada con easing (pop con overshoot, slide, slam según el peso del dato) y salida. Cada aparición de título lleva su SFX.
 - **Transiciones en los cambios de bloque**: cada cambio de bloque/escena lleva una transición con intención (glitch, whip, disolvencia, corte en beat) según la marca del cliente. Un corte seco entre bloques distintos sin transición ni motivo se siente incompleto.
   - En reels con ritmo, el usuario pidió transición **en todos los cortes** (2026-10-02, "faltan transiciones"): 26 en 57 s quedó aprobado. Recetas probadas (2–3 frames a cada lado del corte, el corte sigue en el beat): **zoom-blur** = promedio de ~11 escalas de 1 a 1,3×, anclado a los ojos en planos del speaker (así no rompe la regla de los ojos) y al centro en B-roll; **whip** = desplazamiento de ~260 px + desenfoque de movimiento (promedio de ~16 copias corridas), sale hacia un lado y entra desde el otro. Con pocas muestras se ven "escalones" fantasma. Aplicarlas a la imagen ANTES de los textos (los títulos no se barren) y cada una con su whoosh/swipe.
