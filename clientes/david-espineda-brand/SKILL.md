@@ -1,6 +1,6 @@
 ---
 name: "david-espineda-brand"
-description: "Marca y estilo de edición de David Espineda (DAE), SIMPLE Desarrollos / Premier Yacht en Asunción: Owners, subtítulos con resaltado navy, títulos celestes máquina de escribir, sin logo de SIMPLE (se nombra en texto), listas con cuadrado celeste y número solo. Incluye el sistema de flyers A4 en Canva (aprobado 15-12: administración de alquiler y venta). Usar junto con edicion-reels-base; para flyers y piezas gráficas, §9."
+description: "Marca y estilo de edición de David Espineda (DAE), SIMPLE Desarrollos / Premier Yacht en Asunción: Owners, subtítulos con resaltado navy, títulos celestes máquina de escribir, sin logo de SIMPLE (se nombra en texto), listas con cuadrado celeste y número solo. Incluye el sistema de flyers A4 en Canva (aprobado 15-12: administración de alquiler y venta) y el de carruseles 4:5 en Canva (aprobado 17-12: Si no vivís en Paraguay). Usar junto con edicion-reels-base; para flyers y piezas gráficas, §9; para carruseles, §10."
 ---
 
 # David Espineda (DAE) — Marca para video
@@ -152,6 +152,7 @@ B y D usan la placa del logo de SIMPLE: desde el 2026-10-26 ya no va (ver arriba
 - 2026-12-09 (pauta 03-12): usar los drones/calles del cliente cuando los deja en `RECURSOS/`; zoom in en el arranque del CTA; nada de parpadeos (sombra `drop-shadow` del bloque padre + animación = cuadros sueltos sin el texto); la portada la hizo el usuario.
 - 2026-10-30 (pauta 02-11): aprobada sin correcciones. Cifras en guaraníes como las dice la vocera; toma del cuerpo sin imagen útil → off sobre el B-roll de cada característica.
 - 2026-12-15 (flyers alquiler y venta): aprobados sin correcciones. Los títulos de sección del guion no van en el flyer; el logo blanco sí va en las piezas gráficas.
+- 2026-12-17 (carrusel Si no vivís en Paraguay): aprobado; única corrección, sumar "Escribime." al cierre. Sistema en §10.
 
 ## 9. Flyers y piezas gráficas (Canva)
 Aprobado 2026-12-15 ("15-12 DAE FLYERS Alquiler y Venta"). Los flyers **viven en Canva y se entregan editables**. Base: diseño **DAHd0vIg3fs** "DAE FLYERS Administración de alquiler + Venta (SIMPLE)" (https://www.canva.com/d/7D8U9Ztf2e4IBoz), 2 páginas. Para uno nuevo, **duplicar una página** y cambiar foto (`update_fill`) y textos (`replace_text`); no rearmar de cero. Exportes (PNG por página + PDF para imprimir) en `{CARPETA_CLIENTE}/04 FLYERS/<DD-MM DAE FLYERS Título>/`.
@@ -171,3 +172,23 @@ Aprobado 2026-12-15 ("15-12 DAE FLYERS Alquiler y Venta"). Los flyers **viven en
   8. **Contactos** en una barra a sangre `#061327` (y 1664, alto 90), 2 renglones centrados a 22 px: teléfonos en Bold · dirección / mails. Datos de SIMPLE: `0981 180900 | 0981 733891`, `despineda@simple.com.py | rrojas@simple.com.py`, `Augusto Roa Bastos c/ Médicos, Lambaré`.
 - **Al guardar en Canva** quedan avisos de superposición (foto, degradés, título sobre la foto, texto sobre la barra): son las capas a propósito; se guarda con `commit_despite_warnings` después de mirar la miniatura.
 - Si Canva no tiene créditos de IA (`create-design` → `quota_exceeded`), el lienzo sale de `resize-design` sobre un diseño DAE existente (ahí salió del "DAE CARRUSEL SIMPLE", DAHTliEnoTs, sin tocar el original).
+
+## 10. Carruseles (Canva, 4:5)
+Aprobado 2026-12-17 ("17-12 DAE Carrusel David Si no vivís en Paraguay", sin correcciones salvo sumar "Escribime." al cierre). Los carruseles **viven en Canva y se entregan editables** + PNG por placa en `{CARPETA_CLIENTE}/02 CARROUSEL/<MES>/<DD-MM DAE Carrusel Título>/` (`DAE Carrusel <título> - N.png`). Referencias en Canva:
+- **DAHeATfc-QQ** "17-12 DAE Carrusel David Si no vivís en Paraguay" (https://www.canva.com/d/JgAhHDrISmNUbJg), 5 placas: la base para el próximo.
+- **DAHTliEnoTs** "DAE CARRUSEL SIMPLE" (Las 5 preguntas, Premier Yacht) y **DAHVkrwo-wU** (Paraguay tiene grado de inversión): las anteriores del cliente.
+
+Para uno nuevo: `copy-design` de DAHeATfc-QQ (o de las páginas que sirvan), `duplicate_page` para sumar placas del tipo que haga falta, `update_fill` para la foto y `replace_text` con `spans` para los textos. No rearmar de cero ni tocar los originales.
+
+- **Formato:** 1080×1350. Fondo de página degradé azul `#001f65` → `#6895fd`.
+- **Fuente:** `fontRef YAGkzlVc7sY,0` (la misma de los flyers), Bold + Regular. Títulos con interletrado **−0,088** e interlineado **0,78**; texto corrido 52 px, interletrado −0,05, interlineado 0,91. Palabras clave en Bold dentro de frases en Regular.
+- **Color:** celeste `#05a9eb` para el golpe/título y los números; blanco para el resto. Nada de otros colores.
+- **El texto es el del guion, completo y en orden:** no se agregan ni se sacan palabras (el usuario pidió explícitamente el "Escribime." en el cierre cuando el guion no lo traía; preguntar antes de sumar un CTA). El golpe de cada placa se resuelve con tamaño + celeste, partiendo la frase sin cambiarla.
+- **Tipos de placa:**
+  1. **Portada:** foto a sangre + velo navy arriba (forma rectangular con degradé `#002c78` 100 % → 5 %, ~1480×960 desde arriba), isotipo "S" de SIMPLE arriba a la derecha (108, 822; 202×120), flecha "deslizá" blanca/celeste abajo a la derecha. Título alineado a la izquierda (x 108, ancho 864, top ≈ 228): 1.ª frase en celeste Bold 104–112 px, bajada blanca 62 px con palabras clave en Bold, remate en celeste Bold ~84 px ("no es lo mismo.").
+  2. **Foto con velo:** foto a sangre + el mismo velo navy arriba; texto centrado (x 108, ancho 864) en la parte alta (top 150–190), donde el velo es más denso. Título 80 px (blanco + la parte clave en celeste) y lista o bajada en blanco 60–62 px.
+  3. **Tarjeta:** sin foto. Fondo azul con ondas decorativas, rectángulo con borde de 4 px en degradé celeste → blanco → celeste y esquinas redondeadas (94, 190; 892×960), isotipo "S" arriba al centro. Adentro: número (lista) o comillas "“" (testimonio) en celeste Bold 171 px, texto blanco 52 px y golpe en celeste Bold ~92–104 px.
+  4. **Cierre:** foto + velo navy arriba + velo blanco abajo (la misma forma rotada 180°) con el **logo SIMPLE completo** (navy + celeste) centrado en y ≈ 832. Texto arriba: frase en celeste Bold 96 px, bajada blanca 60 px con claves en Bold y **"Escribime."** blanco Bold 76 px al final.
+- **Fotos:** que se lean Asunción / Paraguay. Primero lo del cliente (renders de Premier Yacht ya subidos a Canva: pileta `MAHTl-BMsiU`, maqueta `MAHTlpKn7BU`); después Pexels (aprobadas en 17-12: 34298766 Asunción torres + casas entre árboles, 29952462 casa blanca con tejas y jardín, 8730977 mano firmando). Se suben a Canva con `upload-asset-from-url` desde `https://images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1080&h=1350` (ya recortada a 4:5). Elegir fotos con cielo o zona lisa arriba, donde va el texto.
+- **Al guardar:** los avisos de superposición son las capas a propósito (foto, velos, ondas, textos); se guarda con `commit_despite_warnings` después de mirar la miniatura de cada placa. Canva a veces avisa que una palabra "se parte" cuando en la miniatura entra en una línea: manda la miniatura.
+- **Exportar:** `export-design` PNG `pro` 1080×1350 (todas las páginas o solo la corregida) y bajar a la carpeta con los nombres de arriba.
