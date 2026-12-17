@@ -66,3 +66,9 @@ Base: `{CARPETA_CLIENTE}/01 REELS/2026/`. Todas 1080×1920, 25 fps. Análisis 20
 - Guion de Tomi, textual: "De depender de los referidos a poner 8 propiedades bajo contrato en 3 meses. La historia de Angélica Medina." → sus dos fuentes (referidos y leads del broker), sin control → construyó un sistema propio de marketing y contenido → 8 propiedades bajo contrato en 3 meses con clientes que no la conocían → masterclass gratuita, martes 8 de diciembre, en vivo por Zoom, 7 PM (Miami).
 - Fotos: PORTADA (Fran y Angélica en el porche) en la tapa y Fran al teléfono frente al río de Miami (IMG_0839) en el cierre. Las otras 6 de la carpeta no se usaron.
 - Aprobado sin correcciones el 2026-12-01. Detalle en SKILL.md §15, "Variante caso de éxito".
+
+## 15-12 FM miami — reel de opinión en exteriores (67,8 s) ★ primer reel con pregunta en off
+- Ruta: `01 REELS/12 DICIEMBRE/15-12 FM miami/` (crudo `VIDEOS/IMG_1010.MOV`, stock de Miami en `RECURSOS/`, voz mejorada en `VOZ/AUDIO MEJORADO.wav`, música en `MUSICA/`, scripts en `PROYECTO/scripts/`). Vista en `assets/ref/reel_1512_miami.jpg`.
+- Fran en la terraza frente al Kaseya Center responde "¿qué es lo que más te gusta de Miami?": no son los edificios, el lujo ni los autos, sino que todos buscan estar mejor (relaciones, finanzas, salud) en un ecosistema colaborativo que hace crecer la ciudad.
+- Correcciones de Tomi en la v1: música funk en vez de *Motivating Mornings*, arranque con Fran en plano (no B-roll), texto siempre que habla (los títulos tapaban el resto de la frase), cierre con stock de día en vez de la ciudad de noche, y "Fran," como primer renglón del título del hook. Aprobado 2026-12-17. Detalle en SKILL.md §17.
+

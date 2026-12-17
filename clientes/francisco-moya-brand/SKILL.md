@@ -51,6 +51,7 @@ Archivos en `assets/fonts/` (Light, Regular, Medium, SemiBold, Bold, ExtraBold, 
 - Dos personas en plano general (entrevista de pie): centrados entre los dos, a la altura del torso (y ≈ 880), sin tapar caras.
 - Sobre placa blanca o negra: el subtítulo pasa a ser el texto de la placa (gris carbón sobre blanco, blanco sobre negro), centrado en y = 960, mismo sistema de pesos.
 - Bajo una foto-tarjeta: gris carbón, ~50 px debajo de la foto (sección 4).
+- **Siempre que Fran habla hay texto en pantalla** (corrección de Tomi, 2026-12-17, 15-12 Miami). Un título se va cuando Fran sigue con palabras que el título no muestra, con al menos 0,85 s después de su último golpe, y ahí vuelven los subtítulos. Los subtítulos se ocultan cuadro a cuadro, no por bloque: un bloque que empezó debajo del título aparece apenas el título sale. En las placas, el texto cubre todo lo que se dice (renglones de más o una leyenda en el motion). Antes de renderizar, comprobar por código que ningún cuadro con una palabra alineada quede sin texto.
 
 ## 4. Sistema gráfico (lo que hace reconocible la marca)
 Referencia visual: `assets/ref/sistema_grafico.jpg`.
@@ -87,6 +88,7 @@ Natural, sin looks marcados. Fran graba mucho en exteriores luminosos (cielo azu
 | **Trend / meme** (10-07) | Texto fijo de trend, plano único, música del trend. Sin subtítulos. |
 | **YouTube / VSL / charla (horizontal)** | Mismo sistema tipográfico en 1920×1080: títulos en la pared libre al costado de Fran, placas, fotos-tarjeta con el material vertical, botón animado si hay CTA. Detalle en la sección 11. |
 | **Pauta de webinar (vertical, por ciudad)** | Selfie a cámara + títulos-golpe + placas blancas con motion + B-roll solo de la ciudad que nombra. **Sin portada.** Variante orgánica (evento + ciudad, zona hasta y = 1440). Detalle en la sección 14. |
+| **Reel de opinión en exteriores (pregunta en off)** | Fran de cuerpo entero en una locación, respondiendo una pregunta que le hacen fuera de cámara. Títulos-golpe arriba de la cabeza, 2–3 placas con motion, B-roll propio de la ciudad sobre cada cosa que nombra, música funk. Detalle en la sección 17. |
 
 ## 9. Portadas
 Analizadas 2026-10-07 sobre `11-07 FM Argentina` y 5 portadas de mayo (`assets/ref/portadas_mayo.jpg`):
@@ -222,4 +224,26 @@ Aprobado en **13-12 FM Recap entrevistas 3** (2026-12-16, v3, 47 s). Referencia:
 - **Música**: "The Only One" (Kinone, la de la apertura del evento) por compases, golpe final en la última palabra. Tomi pidió subirla: aprobada a **~11,7 dB bajo la voz** (con 15 dB no se escuchaba).
 - **Voz**: Tomi la mejora. Se le pasa la voz cruda montada en `VOZ/` y vuelve sin desfase; va por `voz_cadena.py … mejorada`.
 - **Sin portada** (Tomi, 2026-12-16: "no hace falta para este video"), igual que las pautas de webinar.
+
+## 17. Reel de opinión en exteriores con pregunta en off (vertical)
+Aprobado en **15-12 FM miami** (2026-12-17, v2, 67,8 s), vista en `assets/ref/reel_1512_miami.jpg`. Proyecto: `remotion-local/src/fm1512/` (scripts en `~/work-fm1512/`: `cortes.py`, `edl.py`, `gen_data.py`, `mezcla.py`, en la máquina de Tomi).
+- **Crudo**: una sola toma de iPhone de 90 s. Fran de pie, de cuerpo entero, en una terraza con la ciudad de fondo, contestando "¿qué es lo que más te gusta de Miami?". La pregunta la hace una persona fuera de cámara. El stock lo deja Tomi en `RECURSOS/`: material propio de Miami, con algunos clips en HLG que van a SDR con `avconvert`.
+- **Corte**: se sacan los comentarios previos ("Tremendo", "Bien"), los arranques en falso y las pausas de más de 0,5 s. Cada corte va tapado con un punch, un inserto o una placa.
+- **El video arranca con Fran en plano** (corrección de Tomi): nada de B-roll en el hook. La pregunta va como título arriba de la cabeza, con el nombre como primer renglón, también pedido de Tomi: "Fran," Bold / "¿qué es lo que más" / "te gusta de" / "**MIAMI?**" en Black. Cada renglón entra cuando ella lo dice y el primero ya se ve en el cuadro 0. Si durante la pregunta entra en cuadro la mano de quien pregunta, el audio de la pregunta va sobre otro momento del crudo en que Fran escucha callado mirando la ciudad.
+- **Plano abierto**: Fran es chico en el cuadro (la cara mide ~80 px de ancho en 1080). Los planos a cámara alternan zoom 1,18 y 1,42 anclados a los ojos. Los ojos se miden con `track_cara.swift`, porque con la cara tan chica los otros detectores fallan. Los títulos van en el cielo, arriba de la cabeza. Los subtítulos van centrados en x = 540, debajo del mentón.
+- **Títulos-golpe** sobre Fran: "lo que / **REALMENTE** / me gusta", "estar un poquito / **MEJOR**", "literal cada / **2 O 3 MESES**", "nuestros clientes / **NOS REFIEREN**", "lo más lindo que tiene / **MIAMI**", "la forma que lo hace es / **COLABORANDO**".
+- **Sobre B-roll**:
+  - "que son los" + **EDIFICIOS / LUJO / AUTOS** en ExtraBold blanco, cada palabra sobre su clip: torres, yate y autos de noche. Al final se tachan con una línea blanca, porque "no es lo que la gente cree".
+  - Enumeración numerada: un círculo blanco con el número arriba del título ("en sus / **RELACIONES**", "**FINANZAS**", "**SALUD** / física, mental"), sobre gente caminando, Fran con la notebook y Fran en el gimnasio.
+  - "la ciudad realmente / **CREZCA**" y "aparecen / **TORRES NUEVAS**" sobre torres.
+  - Los títulos sobre B-roll claro llevan una sombra más fuerte (cuatro capas, hasta 90 px de difusión), sin velo sobre la imagen.
+- **Placas**:
+  - Negra: "no es lo que la / **MAYORÍA** / de la gente cree".
+  - Blanca: "hay un espíritu y / un ecosistema muy / **COLABORATIVO**", con una red de 7 personas que se conectan.
+  - Blanca: "cómo van creciendo / en la cantidad de volumen de / **OPERACIONES**", con 4 barras que crecen, una flecha en diagonal, una fila de personas y la leyenda "**crecimiento** de personas".
+  - En las tres, el bloque va centrado en y = 960.
+- **Cierre**: un stock **de día** de torres. Tomi no quiso la ciudad de noche. El clip va a 0,8x para que no llegue a mostrar la calle. El título "la ciudad / **NO PARA** / de crecer" queda firme hasta el último cuadro.
+- **Música funk** (pedido de Tomi): *Funkee Monkeee* (Mixkit) desde 8 s, 16 dB bajo la voz con hueco de EQ de −5 dB. 86 SFX: whoosh en cada transición y pop en cada renglón de título, en cada palabra de la lista y en cada pieza del motion.
+- **Voz**: Tomi la mejora. Se le pasa la voz cruda montada y vuelve sin desfase; va por `voz_cadena.py … mejorada` (−12,6 LUFS, LRA 2,6 → 1,6). Master −11,1 LUFS / −1,5 dBTP.
+- **Sin portada** (Tomi, 2026-12-17: "no hay que hacer portada para este creativo").
 
