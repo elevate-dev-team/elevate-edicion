@@ -1,6 +1,6 @@
 ---
 name: maria-jose-velazquez-brand
-description: Identidad visual para video de María José "Majo" Velázquez (MJV), Realtor colombiana en el suroeste de Florida (Naples, Estero, Lehigh Acres, Fort Myers; broker Mato Realty; host de Airbnb; USD, español neutro). Montserrat con contraste de pesos (SemiBold blanco en los subtítulos de 1–3 palabras, Black coral en la palabra clave, golpes y precios, interletrado e interlineado apretados) y Playfair Display Italic en arena como acento para la frase emocional y su nombre (eco de su firma en cursiva), placas navy noche, cajas de datos en azul Mato, paleta Gulf navy + coral (navy #0E1B3D, azul Mato #1F3B8C, arena #F2E8DA, coral #F26B5B, blanco), sin dorado para no confundirla con los otros realtors de Florida, más las portadas aprobadas de Facebook y WhatsApp (foto de Orlando con velo navy, nombre en Playfair arena y "ASESORA INMOBILIARIA · NAPLES, FLORIDA" en coral) y las destacadas de Instagram (íconos coral metalizado sobre azul Mato). Identidad propuesta el 16-12-2026 sin piezas aprobadas todavía: la primera edición la termina de definir. Se usa junto con la skill edicion-reels-base (reglas obligatorias). Usar SIEMPRE que se edite, subtitule, anime o diseñe cualquier pieza de María José Velázquez / Majo Velasquez / MJV / bienesyraicesflorida (reels, pauta de propiedades, portadas, carruseles), o cuando el usuario diga "editá el video de Majo", "video de MJV", "con la marca de Majo", aunque no mencione la skill.
+description: Identidad visual para video de María José "Majo" Velázquez (MJV), Realtor colombiana en el suroeste de Florida (Naples, Estero, Lehigh Acres, Fort Myers; broker Mato Realty; host de Airbnb; USD, español neutro). Montserrat con contraste de pesos (SemiBold blanco en los subtítulos de 1–3 palabras, Black coral en la palabra clave, golpes y precios, interletrado e interlineado apretados) y Playfair Display Italic en arena como acento para la frase emocional y su nombre (eco de su firma en cursiva), placas navy noche, cajas de datos en azul Mato, paleta Gulf navy + coral (navy #0E1B3D, azul Mato #1F3B8C, arena #F2E8DA, coral #F26B5B, blanco), sin dorado para no confundirla con los otros realtors de Florida, más las portadas aprobadas de Facebook y WhatsApp (foto de Orlando con velo navy, nombre en Playfair arena y "ASESORA INMOBILIARIA · NAPLES, FLORIDA" en coral) y las destacadas de Instagram (íconos coral metalizado sobre azul Mato). Incluye el sistema de carruseles 4:5 con video (§10, aprobado 22-12: Bingo del diciembre colombiano en Florida). Los reels y la pauta siguen con la identidad propuesta el 16-12-2026, sin piezas aprobadas todavía. Se usa junto con la skill edicion-reels-base (reglas obligatorias). Usar SIEMPRE que se edite, subtitule, anime o diseñe cualquier pieza de María José Velázquez / Majo Velasquez / MJV / bienesyraicesflorida (reels, pauta de propiedades, portadas, carruseles), o cuando el usuario diga "editá el video de Majo", "video de MJV", "con la marca de Majo", aunque no mencione la skill.
 ---
 
 # María José "Majo" Velázquez (MJV) — Marca para video
@@ -64,7 +64,9 @@ Sin portadas propias que analizar todavía (las de su Instagram son frames con s
 Cuando haya 4–5 portadas aprobadas, rehacer esta sección según `portadas-reels` §0. (Las portadas de Facebook/WhatsApp y las destacadas están en la §9.)
 
 ## 6. Referencias aprobadas (REFERENCIA, no fórmula)
-Todavía ninguna. La primera pieza editada queda acá como "referencia aprobada en curso" con su carpeta, duración y qué funcionó.
+- **A. Carrusel de Navidad con video** (`{CARPETA_CLIENTE}/02 CARROUSEL/12 DICIEMBRE/22-12 MJV CARRUSEL NAVIDAD MAJO`, aprobado por el editor el 2026-12-22 a la primera): 3 placas 4:5 con motion y música, sin voz. Primera pieza hecha con esta identidad. Detalle en la §10.
+
+Reels y pauta: todavía ninguna. La primera que se apruebe se suma acá con su carpeta, duración y qué funcionó.
 
 ## 7. Ideas que pueden sumar (opcionales, a criterio)
 - Pin de mapa de SW Florida (Naples / Estero / Lehigh Acres) en navy con la zona en pastilla azul Mato.
@@ -86,3 +88,25 @@ Archivos en `assets/redes/`. Editables en la carpeta de Canva "MJV Portadas (Maj
 - **Portadas FB/WA:** foto aérea de Orlando al atardecer a sangre, con velo navy `#0E1B3D` sólido hasta ~1/3 del ancho y que se abre recién hacia el 85 % (que tape toda la bajada; 16-12 se corrió porque "Naples, Florida" no se leía) (el sol y los edificios quedan a la vista). Texto a la izquierda, centrado en su bloque: **"Majo Velázquez"** en Playfair Display regular (no itálica) arena `#F2E8DA` (112 px en FB, 130 px en WA) y debajo **"ASESORA INMOBILIARIA · NAPLES, FLORIDA"** en Montserrat SemiBold coral `#F26B5B`, 22/26 px (no más ancha que el nombre; ciudad en inglés: Naples, nunca Nápoles), interletrado amplio (0,3). Nada más: sin teléfono ni logo.
 - **Destacadas:** ícono en coral metalizado (cobre rosado, con brillo) sobre azul Mato `#213C8D` con destellos blancos en las esquinas sup. izq. e inf. der. Íconos simples y llenos, dentro o como círculo: casa, documento, info, persona, llave. Una destacada nueva sigue el mismo tratamiento: la 05-llave (16-12) se hizo por código con `scripts/destacada_llave.py` (toma el fondo de 03-info, disco de cobre con degradé diagonal medido y la llave calada a 45°); para otro ícono, cambiar el dibujo del calado.
 - La foto de perfil la hace Tomi.
+
+## 10. Carruseles (4:5, con video)
+Referencia: **22-12 "Bingo del diciembre colombiano en Florida"** (ver §6 A). Tira de las placas 2 y 3 en `assets/carrusel/ref-2212-navidad.jpg` (cartón sin marcar, a medio marcar y cierre); la portada está en `EXPORT/` de la carpeta del cliente, porque lleva la foto de su familia con sus hijas.
+
+**Formato**
+- 1080×1350 a 30 fps, un mp4 por placa (8,7 / 17,5 / 13,9 s) más el PNG quieto de cada una. Carpeta: `EXPORT/VIDEO`, `EXPORT/IMAGEN`, `PROYECTO`, `MUSICA`, `IMAGENES`.
+- El **cuadro 0 de cada placa ya tiene que decir algo**, porque es lo que se ve al deslizar: portada completa en la 1, cartón entero en la 2, título + objeto en la 3. Nunca un fondo vacío.
+- Los objetos que entran no pasan por encima del título (la valija caía sobre el texto y se cambió: ya está en su lugar y se sacude).
+
+**Sistema visual**
+- Fondo navy con degradé radial a azul (PNG fijo con grano, `fondo.png`) y contenido entre x 36 y 1044.
+- Títulos en Montserrat Black blanco con la clave en **coral** (58–98 px) + una línea en Playfair Italic arena (58–88 px). Bajada en SemiBold blanco. Firma "Majo" en Playfair Italic arena, 122 px, que se escribe de izquierda a derecha.
+- **Portada:** foto propia de Majo a sangre abajo, fundida a navy arriba donde va el título; pastilla coral con texto navy y flecha en círculo navy abajo. Preferir una foto real de su carpeta `00 IMAGEN DE MARCA/01. FOTOS PRIMERA PUBLICACIÓN` antes que stock. Si aparecen sus hijas o su pareja, avisar para que ella confirme.
+- **Lista larga como cartón o grilla:** panel arena, tarjetas blancas con número azul, ícono de línea azul con un detalle coral y texto Bold navy de 29 px en 2–3 renglones cortados a mano. Al marcarse, la tarjeta pasa a azul Mato con texto blanco y tilde coral. El texto se lee siempre, marcado o no.
+- **Ilustración que cuenta la frase** (la Navidad en la maleta → valija que se abre y sale una palmera con luces). En piezas navideñas se admiten el verde de la palmera y el amarillo cálido de las luces, fuera de paleta y solo ahí.
+- Detalles navideños: guirnalda de luces arriba que titila con la música y confeti en el remate.
+
+**Ritmo y audio**
+- Todo cae en la grilla de la música y cada placa arranca en el comienzo de una frase del tema. El chiste del guion marca el ritmo ("se vale hacer trampa" → las últimas 8 casillas van al doble de velocidad).
+- *Christmas Gifts* (Mixkit 862, instrumental, 110 BPM, fase 0,511 s): arranques en los tiempos 59, 75 y 211; el golpe final es el tiempo 235. SFX: pop, click, swoosh y whoosh. Master −11 LUFS, pico ≤ −1 dBFS.
+
+**Código:** `template/mjv2212nav/` (Remotion: comps `P1`–`P3`, prop `fijo` para el PNG; `mezcla.py` arma el audio). Las fuentes salen de `assets/fonts/`; la foto de portada va como `familia.jpg` en la carpeta pública.
