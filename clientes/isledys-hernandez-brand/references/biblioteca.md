@@ -14,6 +14,7 @@ Rutas con los marcadores de `edicion-reels-base` §0. Si el editor no tiene un a
 | Funkee Monkeee (Mixkit 1140) | `https://assets.mixkit.co/music/1140/1140.mp3`; copia en `MUSICA/` de 03-11 | Funk instrumental (Demucs −50 dB). Denso: banda de la voz 5,5 dB bajo el total. Desde 71,15 s en 25,07 s: su golpe final (~96 s) cae con la última palabra; −12 dB + hueco −6 dB en 2,2 kHz y −2 dB en 350 Hz ≈ 20 dB debajo de la voz (voz estéreo −9,3/−9,8/−9,6 / música −30,1 LUFS en hook, cuerpo y CTA) |
 | Mixkit 1003 (funk) | `https://assets.mixkit.co/music/1003/1003.mp3`; copia en `~/work-ism0211/mus/` | Funk instrumental entre 80 y 110 s (Demucs −56 dB; **ojo: tiene voz cantada en ~58–61 s y el archivo termina en silencio desde ~110 s**). Muy denso: banda de la voz 3,4 dB bajo el total. 02-11: desde 85,99 s en 23,53 s, el golpe de 107,3 s cae en "brokerage" y termina con su caída natural; −8 dB + hueco −6 dB en 2,2 kHz y −2 dB en 350 Hz → voz −9,6 / música −29,8 LUFS (~20 dB). Aprobado |
 | Dirty Thinkin' - Michael Ramir C. (Mixkit 989) | `https://assets.mixkit.co/music/989/989.mp3`; copia en `MUSICA/` de 04-11 | Funk instrumental (Demucs −56 dB, 1 % de ventanas > −12 dB). Denso (banda de la voz 5,3 dB bajo el total). 04-11: desde 59,21 s en 26,97 s, el último golpe fuerte (85,5 s) cae en "brokerage" y decae hasta 87 s; fade de 0,3 s al final; −12 dB + hueco −6 dB en 2,2 kHz y −2 dB en 350 Hz → voz −9,4 / música −29,2 LUFS (~20 dB). Aprobado. Descartadas por voz cantada: 1077 *Sounds Good* y 1147 *Midnight Funk* |
+| Light it Up Boy (Mixkit 849) | `https://assets.mixkit.co/music/849/849.mp3`; copia en `MUSICA/` de 02-12 | Funk instrumental (Demucs −39,5 dB, 0 % de ventanas > −12 dB en el tramo usado). 02-12: desde 61,43 s en 30,57 s; su final natural (92,0 s) cae en el último cuadro, 1 s después de la última palabra. Hueco −4 dB en 2,2 kHz y −2 dB en 350 Hz → 16 dB debajo de la voz (voz −9,4 / música −25,4 LUFS). Aprobado |
 
 ## SFX (`{SFX}/`)
 | Archivo | Pico | Uso |
@@ -91,3 +92,10 @@ Se baja con `curl -L https://www.pexels.com/download/video/<id>/` (la búsqueda 
 | Archivo | Tramo | Frase |
 |---|---|---|
 | `Inmobiliario/Agente con clientes/Agente_familia-en-sofa-sala-plano-general_V_4K_6s.mp4` | 0,3–3,0 s (vertical 4K → 1080×1920) | "hay una pregunta que siempre te van a hacer en tu primer showing" (agente con una familia en el living; subtítulo arriba, en y 560, para no tapar las caras) |
+
+## Stock usado en 02-12
+| Archivo | Tramo | Frase |
+|---|---|---|
+| `PAREJA 8.mp4` (banco) | desde 2,0 s | "encontró la propiedad" (pareja de espaldas frente a una casa con garage; texto en y 740–930, sobre el techo) |
+| `CLIENTE REAL STATE 6.mp4` (banco, 2160×3840, 25 fps → 30) | desde 1,0 s | "algún cliente trabado con algún lender" (él se saca los lentes frente a la laptop, ella preocupada; cabezas desde y ≈ 820 → texto en y 450–700 con velo navy). Levantar medios: el clip viene gris. **Ya se había usado en el 03-10** ("CLIENTE REAL STATE 6"): no volver a usarlo pronto |
+| Pexels 6963875 (foto) | — | portada; no usar a esta pareja en el B-roll del mismo video |
