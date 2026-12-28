@@ -79,6 +79,8 @@ Detalle por pieza en `references/piezas.md`. Rutas relativas a `{CARPETA_CLIENTE
 - **K. Pauta dúplex Terra Malva (Vistalba), hook a cámara en 2 tomas + cuerpo en off en 4 notas de voz, con motion** — `11 NOVIEMBRE/13-11 FRI PAUTA Duplex terra malva` (30 s, 30 fps, Remotion; aprobada 2026-11-26 con una corrección: el SFX wink → click). Material en 720p. Portada con la fachada lateral (sin agente).
 - **L. Pauta oficinas a estrenar Complejo Lamas, hook a cámara en 4 tomas (el vocero camina hacia cámara) + cuerpo en off en 4 notas de voz sobre B-roll de WhatsApp en 360p, con motion** — `12 DICIEMBRE/14-11 FRI Oficinas a estrenar` (34,5 s, 30 fps, Remotion; aprobada 2026-12-03, solo cambió la portada: interior de la oficina, sin agente).
 
+- **M. Video gráfico sin voz "Lo que una ficha no te muestra"** (texto + música, 5 escenas) — `04 LOOPS/28-12 FRI Video grafico franchi`, en la raíz de `{CARPETA_CLIENTE}` (24,6 s, 30 fps, Remotion + 4 clips de Kling; aprobado 2026-12-28 sin correcciones).
+
 ## 7. Motion de marca e ideas
 Probados y aprobados en I (05-10), estilo de los motion de DC / REB pero con la identidad FRI:
 - **Comparación con íconos sobre el drone de Mendoza** (navy al 62–85 % encima): "Hoy en / **MENDOZA**" (Black Italic, degradé blanco→beige) → fila de 12 íconos blancos de familia que entran en cascada (pop cada 2 frames) → solo 2 casas en rojo degradé con borde blanco. Para oferta vs. demanda, cantidades, "pocas como esta".
@@ -101,6 +103,12 @@ Sumados en L (14-11 Oficinas a estrenar):
 - **Ficha de ambientes compacta arriba**: 4 tarjetas de 600×84 (radio 24, 14 px entre una y otra) ancladas en y = 300, ícono blanco en círculo navy (baño, taza humeante, baranda, auto) + texto Black 40 con bajada Medium Italic ("BAÑO *propio*") + check rojo. Arriba porque el B-roll horizontal va centrado y la franja de arriba está libre; sirve para nombrar ambientes **sin toma propia**.
 - **Mapa con varios destinos**: el de J con tres rutas punteadas desde el pin de Lamas: CHACRAS al nombrarla y CENTRO / LUJÁN juntos en "los distintos puntos" (pines navy al 80 %). Esquema, no escala: avisarlo.
 - **ALQUILER tachado**: "y dejar de **pagar**" / ALQUILER (Black 128 blanco) con un trazo rojo en degradé que lo cruza (−4°, 8 cuadros, SFX sello) / "todos los **meses**" + 12 casilleros de calendario (E…D, cabecera navy) que entran en cascada y se marcan con una cruz roja. Para "dejar de pagar", "sin expensas", "sin comisión".
+
+Sumados en M (28-12 Video gráfico, sin voz):
+- **Sistema de texto para piezas sin voz**: caja roja en degradé arriba (Medium blanca + golpe Black Italic beige, ≤ 720 px, ícono blanco en círculo navy montado en el borde superior) + tarjeta blanca abajo (base y = 1420, Inter Medium 45 navy, claves en Black rojo, el segundo renglón se destapa ~1,5 tiempos después). El CTA usa las mismas cajas, así la casa de fondo queda luminosa, sin velo.
+- **Ficha en el celular**: mano con pantalla verde (Kling) y la ficha compuesta encima (fotos que pasan en el ritmo, precio borroso); la última foto crece hasta ser la escena siguiente.
+- **Foto contra realidad**: visor → flash → foto impresa que queda igual mientras la pared se mancha. **Reloj 08:00 → 21:30** con sol que pasa a luna sobre la calle.
+- Si la pieza habla de defectos, en la ficha no van casas reales de Franchi; en el cierre sí.
 
 Ideas que pueden sumar (opcionales, a criterio):
 - Pin o mapa simple de Luján de Cuyo en navy cuando la ubicación es el argumento ("a minutos de…").
