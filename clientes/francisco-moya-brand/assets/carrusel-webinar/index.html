@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800;900&display=block" rel="stylesheet">
+<style>
+:root{--navy:#0C1628;--navy2:#111E35;--card:#13213A;--cyan:#13C6FF;--crema:#FDF2E2;--crema2:#F4E5CE;--teal:#0B7F9A;--ink:#0B1220;--gris:#8A97AD;--gris2:#6E7B91}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1440px;overflow:hidden;background:#000}
+.slide{position:absolute;inset:0;width:1080px;height:1440px;display:none;overflow:hidden;font-family:Manrope,sans-serif;color:#fff}
+.slide.on{display:block}
+.navy{background:radial-gradient(120% 90% at 50% 40%,#13213B 0%,#0C1628 60%,#08101E 100%)}
+.crema{background:var(--crema);color:var(--ink)}
+.grain::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;mix-blend-mode:soft-light;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='400'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.4 -.2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.pad{position:absolute;left:85px;right:85px}
+.eye{font-family:Montserrat;font-weight:700;font-size:21px;letter-spacing:.32em;text-transform:uppercase;color:#C9D3E3;display:flex;align-items:center;gap:16px}
+.eye::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--cyan)}
+.crema .eye{color:#4B5A72}.crema .eye::before{background:var(--teal)}
+.mont{font-family:Montserrat;letter-spacing:-.02em}
+.lt{font-weight:300}.blk{font-weight:900;letter-spacing:-.035em}
+.cy{color:var(--cyan)}
+.foot{position:absolute;left:85px;right:85px;bottom:82px;display:flex;justify-content:space-between;align-items:center}
+.num{font-family:Montserrat;font-weight:700;font-size:20px;letter-spacing:.2em;color:var(--gris2)}
+.mk{width:64px}
+.shadow{text-shadow:0 2px 18px rgba(0,0,0,.35)}
+/* tarjeta del medio */
+.panel{background:rgba(19,33,58,.92);border:1px solid rgba(255,255,255,.06);border-radius:26px}
+.lbl{font-family:Montserrat;font-weight:700;font-size:19px;letter-spacing:.28em;color:var(--gris);text-transform:uppercase}
+.row{display:flex;align-items:center;border-radius:20px;padding:0 34px;gap:34px}
+.row .n{font-family:Montserrat;font-weight:800;font-size:30px;width:44px}
+</style></head><body>
+
+<!-- 1 · TAPA -->
+<section class="slide grain" id="s1">
+ <img src="img/skyline.jpg" style="position:absolute;left:0;top:470px;width:1080px;filter:brightness(.82) saturate(.9) contrast(1.02)">
+ <div style="position:absolute;inset:0;background:linear-gradient(180deg,#0A1322 0%,#0A1322 40%,rgba(10,19,34,.85) 48%,rgba(10,19,34,.35) 60%,rgba(10,19,34,.12) 72%,rgba(10,19,34,.25) 84%,rgba(8,14,26,.9) 100%)"></div>
+ <div class="pad" style="top:118px">
+  <div class="eye">El problema</div>
+  <div class="mont lt shadow" style="font-size:52px;line-height:1.12;margin-top:40px">¿Un mes vendés y al siguiente<br>no sabés de dónde va a venir</div>
+  <div class="mont blk cy" style="font-size:108px;line-height:.92;margin-top:22px">tu próximo<br>cliente?</div>
+  <div class="shadow" style="font-size:33px;line-height:1.32;margin-top:34px;letter-spacing:-.02em;color:#D3DAE6">Si dependés de los referidos para generar<br>oportunidades, tu negocio está atado a<br><b style="color:#fff;font-weight:800">algo que no podés controlar.</b></div>
+ </div>
+ <div class="foot">
+  <div style="display:flex;align-items:center;gap:26px"><span style="display:flex;align-items:center;gap:16px"><img src="img/mark.svg" style="height:28px"><span class="mont" style="font-weight:800;font-size:33px;letter-spacing:.01em">ELEVATE</span></span><span style="width:1px;height:30px;background:rgba(255,255,255,.35)"></span><span style="font-weight:700;font-size:21px;color:#D7DEEA">Francisco Moya</span></div>
+  <div style="font-family:Montserrat;font-weight:700;font-size:20px;letter-spacing:.28em;display:flex;gap:16px;align-items:center">DESLIZÁ <span style="letter-spacing:0;font-size:26px">→</span></div>
+ </div>
+</section>
+
+<!-- 2 · REFERIDOS -->
+<section class="slide navy grain" id="s2">
+ <div class="pad" style="top:230px">
+  <div class="eye">Lo que sí depende de vos</div>
+  <div class="mont" style="font-size:60px;line-height:1.07;margin-top:44px"><span class="lt">Los referidos no pueden ser</span><br><b style="font-weight:800;letter-spacing:-.03em">tu única fuente<br>de clientes.</b></div>
+ </div>
+ <div class="pad panel" style="top:610px;height:390px;padding:44px 46px">
+  <div class="lbl">Tus fuentes de clientes</div>
+  <div style="margin-top:40px;display:flex;justify-content:space-between;font-family:Montserrat;font-weight:700;font-size:21px;letter-spacing:.2em;color:#8C9AB2"><span>HOY</span></div>
+  <div style="margin-top:14px;height:62px;border-radius:14px;background:linear-gradient(180deg,#C9D3E3,#7C8AA3);display:flex;align-items:center;padding:0 24px;color:#0B1220;font-weight:800;font-size:25px">Referidos</div>
+  <div style="margin-top:40px;font-family:Montserrat;font-weight:700;font-size:21px;letter-spacing:.2em;color:var(--cyan)">CON UN SISTEMA PROPIO</div>
+  <div style="margin-top:14px;height:62px;display:flex;gap:6px;font-weight:800;font-size:23px;color:#0B1220">
+   <div style="flex:1.1;border-radius:14px 4px 4px 14px;background:linear-gradient(180deg,#C9D3E3,#7C8AA3);display:flex;align-items:center;padding-left:22px">Referidos</div>
+   <div style="flex:1.2;border-radius:4px;background:#13C6FF;display:flex;align-items:center;padding-left:22px">Marketing</div>
+   <div style="flex:1.3;border-radius:4px 14px 14px 4px;background:#0E95C2;display:flex;align-items:center;padding-left:22px;color:#fff">Seguimiento</div>
+  </div>
+ </div>
+ <div class="pad" style="top:1060px;font-size:38px;line-height:1.3;letter-spacing:-.02em">
+  <span style="color:#C3CCDA">Necesitás construir</span> <b style="font-weight:700">un sistema propio</b> <span style="color:#C3CCDA">para generar consultas y dejar de esperar a que las oportunidades</span> <b class="cy" style="font-weight:700">lleguen solas.</b>
+ </div>
+ <div class="foot"><span class="num">2 / 4</span><img class="mk" src="img/mark.svg"></div>
+</section>
+
+<!-- 3 · LA CLASE -->
+<section class="slide crema grain" id="s3">
+ <div class="pad" style="top:330px">
+  <div class="eye">Clase en vivo</div>
+  <div class="mont" style="font-size:76px;line-height:1.02;margin-top:42px"><span class="lt">¿Qué vas a aprender</span><br><b style="font-weight:900;letter-spacing:-.035em">en esta clase?</b></div>
+  <div style="margin-top:60px;display:flex;flex-direction:column;gap:20px">
+   <div class="row" style="background:var(--crema2);border:1px solid #E7D6BC;height:112px"><span class="n" style="color:var(--teal)">01</span><span style="font-size:32px;font-weight:600;letter-spacing:-.02em">Cómo <b style="font-weight:800">posicionarte</b> para que los clientes te elijan.</span></div>
+   <div class="row" style="background:var(--crema2);border:1px solid #E7D6BC;height:112px"><span class="n" style="color:var(--teal)">02</span><span style="font-size:32px;font-weight:600;letter-spacing:-.02em">Cómo generar <b style="font-weight:800">consultas calificadas</b> con marketing.</span></div>
+   <div class="row" style="background:var(--crema2);border:1px solid #E7D6BC;height:146px"><span class="n" style="color:var(--teal)">03</span><span style="font-size:32px;font-weight:600;letter-spacing:-.02em;line-height:1.3">Cómo hacer <b style="font-weight:800">seguimiento</b> para convertir<br>más oportunidades en <span style="color:var(--teal);font-weight:800">ventas.</span></span></div>
+  </div>
+ </div>
+ <div class="foot"><span class="num" style="color:#7C879A">3 / 4</span><img class="mk" src="img/mark-dark.svg"></div>
+</section>
+
+<!-- 4 · CTA -->
+<section class="slide grain" id="s4" style="background:#0B1527">
+ <div style="position:absolute;top:0;bottom:0;right:-20px;width:760px;background:url(img/fran.jpg) 50% 30%/cover;filter:brightness(.92) saturate(.92)"></div>
+ <div style="position:absolute;inset:0;background:linear-gradient(90deg,#0B1527 0%,#0B1527 30%,rgba(11,21,39,.88) 42%,rgba(11,21,39,.4) 54%,rgba(11,21,39,0) 66%)"></div>
+ <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,21,39,.35) 0%,rgba(11,21,39,0) 25%,rgba(11,21,39,0) 70%,rgba(11,21,39,.75) 100%)"></div>
+ <div class="pad" style="top:340px">
+  <div class="eye">Clase en vivo</div>
+  <div class="mont shadow" style="font-size:56px;line-height:1.08;margin-top:40px"><span class="lt">Es momento de dejar<br>de depender</span> <b style="font-weight:800;letter-spacing:-.03em">de los<br>referidos.</b></div>
+  <div class="mont cy" style="font-weight:700;font-size:23px;letter-spacing:.3em;margin-top:64px">MARTES</div>
+  <div class="mont blk shadow" style="font-size:118px;line-height:1;margin-top:10px">8/12</div>
+  <div style="display:inline-flex;align-items:center;gap:14px;margin-top:28px;padding:16px 28px;border:1px solid rgba(255,255,255,.14);border-radius:40px;background:rgba(11,21,39,.6);font-weight:700;font-size:27px"><span style="width:10px;height:10px;border-radius:50%;background:var(--cyan)"></span>7 PM · hora de Miami</div>
+  <div style="margin-top:44px"><div style="display:inline-flex;align-items:center;gap:22px;padding:24px 44px;border-radius:50px;background:var(--crema);color:var(--ink);font-weight:800;font-size:31px">Reservá tu lugar <span style="font-size:30px">→</span></div></div>
+  <div class="mont" style="font-weight:700;font-size:20px;letter-spacing:.28em;color:#AEB9CB;margin-top:30px">LINK EN LA BIO</div>
+ </div>
+ <div class="foot"><span class="num">4 / 4</span><img class="mk" src="img/mark.svg"></div>
+</section>
+
+<script>
+const n=(location.hash||'#1').slice(1);
+document.getElementById('s'+n).classList.add('on');
+</script>
+</body></html>
