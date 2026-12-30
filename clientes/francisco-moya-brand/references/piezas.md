@@ -72,3 +72,7 @@ Base: `{CARPETA_CLIENTE}/01 REELS/2026/`. Todas 1080×1920, 25 fps. Análisis 20
 - Fran en la terraza frente al Kaseya Center responde "¿qué es lo que más te gusta de Miami?": no son los edificios, el lujo ni los autos, sino que todos buscan estar mejor (relaciones, finanzas, salud) en un ecosistema colaborativo que hace crecer la ciudad.
 - Correcciones de Tomi en la v1: música funk en vez de *Motivating Mornings*, arranque con Fran en plano (no B-roll), texto siempre que habla (los títulos tapaban el resto de la frase), cierre con stock de día en vez de la ciudad de noche, y "Fran," como primer renglón del título del hook. Aprobado 2026-12-17. Detalle en SKILL.md §17.
 
+## 35-12 FM Recap 2026 — recap de clientes (153,7 s) ★ primera pieza con la identidad nueva (vidrio azul)
+- Ruta: `01 REELS/12 DICIEMBRE/35-12 FM Recap 2026/` (crudos en `VIDEOS/`, recap 2024 en `RECURSOS/` como referencia, `GUION DE EDICION - Recap 2026.md`, final `EXPORT/35-12 FM Recap 2026 - v2.mp4`). Vista en `assets/ref/recap_vidrio_2026.jpg`.
+- 14 clientes en tres bloques: antes, ahora y qué le dirían a alguien que duda. Cierra Ángel Roque: "es algo que no lo puedo ni describir".
+- Correcciones de Tomi: intro de Elevate, preguntas en placa en lugar de Fran a cámara, frases sin cortar (Patricia "estructura", Ángel al final), cierre con el logo y "Vamos por más en 2027", y sacar el parpadeo de las placas. Aprobado 2026-12-30. Detalle en SKILL.md §18 y §19.

@@ -1,12 +1,13 @@
 ---
 name: francisco-moya-brand
-description: Identidad visual y estilo de edición de Francisco "Fran" Moya (FM), argentino, coach y líder de un equipo de agentes inmobiliarios en Florida. Montserrat con interletrado e interlineado muy bajos y contraste de pesos (Medium + ExtraBold/Black, Bold Italic de acento), subtítulos blancos chicos de 1–3 palabras al pecho, placas blancas/negras con texto gris carbón, fotos-tarjeta sobre fondo blanco, títulos apilados, amarillo #FFC324 en portadas. Carruseles de caso de éxito 1080×1350 con estética propia (foto a sangre, MAYÚSCULA blanca + rojo #D7122A, pastillas rojas, CTA Comentá "ELEVATE") con plantilla y script, carruseles de tendencia 1122×1402 de dos fotos por placa + flecha ↓ (Montserrat Regular + Bold, minúscula con mayúscula inicial) y carruseles de webinar 1080×1440 estilo "Carruseles pauta" (azul noche con grano + crema, cian, Montserrat Light/Black + Manrope, solo 2 fotos), con plantilla y script. Regla: nada de stock que no sea real; el B-roll sale de MATERIAL VIAJES (catálogo clip por clip de Florida Octubre 2026 incluido). Zooms, rotoscopia, animación de texto, música y transiciones. Se usa con edicion-reels-base y portadas-reels. Usar SIEMPRE que se edite, subtitule, anime o diseñe cualquier pieza de Fran Moya / FM (reels, YouTube, entrevistas al equipo, portadas), al buscar B-roll de sus viajes, o cuando digan "video de Fran", "video de FM", "carrusel de Fran", "marca de Francisco Moya".
+description: Identidad visual y estilo de edición de Francisco "Fran" Moya (FM), argentino, coach y líder de un equipo de agentes inmobiliarios en Florida. Identidad vigente desde el 30-12-2026: tarjeta de vidrio azul acero con borde claro + asterisco de vidrio (títulos, preguntas, nombres, cifras) sobre negro azulado, con componentes de Remotion listos (§18). Montserrat con interletrado e interlineado muy bajos y contraste de pesos (Medium + ExtraBold/Black), subtítulos blancos chicos de 1–3 palabras, fotos-tarjeta, títulos apilados, amarillo #FFC324 en portadas. Recap de clientes con testimonios (§19). Carruseles de caso de éxito 1080×1350 con estética propia (foto a sangre, MAYÚSCULA blanca + rojo #D7122A, pastillas rojas, CTA Comentá "ELEVATE") con plantilla y script, carruseles de tendencia 1122×1402 de dos fotos por placa + flecha ↓ (Montserrat Regular + Bold, minúscula con mayúscula inicial) y carruseles de webinar 1080×1440 estilo "Carruseles pauta" (azul noche con grano + crema, cian, Montserrat Light/Black + Manrope, solo 2 fotos), con plantilla y script. Regla: nada de stock que no sea real; el B-roll sale de MATERIAL VIAJES (catálogo clip por clip de Florida Octubre 2026 incluido). Zooms, rotoscopia, animación de texto, música y transiciones. Se usa con edicion-reels-base y portadas-reels. Usar SIEMPRE que se edite, subtitule, anime o diseñe cualquier pieza de Fran Moya / FM (reels, YouTube, entrevistas al equipo, portadas), al buscar B-roll de sus viajes, o cuando digan "video de Fran", "video de FM", "carrusel de Fran", "marca de Francisco Moya".
 ---
 
 # Francisco Moya (FM) — Marca y estilo de edición
 
 Reglas obligatorias (márgenes, cara, voz, niveles, fin al terminar de hablar, ojos fijos en los punch-ins, SFX, revisión): skill **`edicion-reels-base`**, siempre. Portadas: **`portadas-reels`** + la sección 9 de esta skill. Esta skill suma lo propio del cliente.
 
+- **Identidad vigente (desde el 2026-12-30): tarjeta de vidrio azul + asterisco, sección 18.** Tomi: "hagámoslo siempre con la nueva identidad". Donde la 18 dice algo distinto de las secciones 2, 4 y 5 (placas, encabezado en caja, títulos), manda la 18.
 - Cliente: **Francisco "Fran" Moya**, argentino, coach de negocio inmobiliario y líder de un equipo de agentes en Florida (Miami, Tampa, Orlando). Habla de crecimiento de agentes, sistemas, medir el negocio, prospectar, captaciones, equipo. Siglas: **FM**.
 - Tono: directo, de mentor, con humor y referencias pop/fútbol ("*anulo mufa*", Netflix, Argentina campeón). Habla con **voseo argentino** ("medís", "tenés", "vos") y los subtítulos respetan lo que dice; las placas de CTA escritas usaron neutro ("Comenta… si quieres"): ante la duda, preguntar. Fran es la cara; a veces entrevista a alguien del equipo (ej. Aleja).
 - **La carpeta `00 IMAGEN DE MARCA` NO vale** (identidad vieja: Monument Extended, manchas, texturas, degradés Elevate). La marca actual sale de los videos de 2026 que se analizaron acá (sección 10).
@@ -41,7 +42,7 @@ Archivos en `assets/fonts/` (Light, Regular, Medium, SemiBold, Bold, ExtraBold, 
 - **Gris carbón `#2C2C2C`** para texto sobre fondos claros (placas blancas, títulos sobre el blanco quemado del fondo).
 - Placa blanca **`#FDFDFD`**, placa negra **`#222222`** (no negro puro).
 - **Amarillo `#FFC324`**: color de acento de las **portadas** (palabra-golpe). En el video no se usa salvo pedido.
-- Sin degradés de marca, sin texturas, sin manchas (eso era la identidad vieja).
+- Sin degradés de marca, sin texturas, sin manchas (eso era la identidad vieja). La excepción es el vidrio azul de la identidad nueva (sección 18).
 
 ## 3. Subtítulos
 - Blancos, **Montserrat Medium + clave en ExtraBold** (+ acento Bold Italic), sombra suave (blur ~10–15 px, 30–40 %), **sin caja**.
@@ -54,6 +55,7 @@ Archivos en `assets/fonts/` (Light, Regular, Medium, SemiBold, Bold, ExtraBold, 
 - **Siempre que Fran habla hay texto en pantalla** (corrección de Tomi, 2026-12-17, 15-12 Miami). Un título se va cuando Fran sigue con palabras que el título no muestra, con al menos 0,85 s después de su último golpe, y ahí vuelven los subtítulos. Los subtítulos se ocultan cuadro a cuadro, no por bloque: un bloque que empezó debajo del título aparece apenas el título sale. En las placas, el texto cubre todo lo que se dice (renglones de más o una leyenda en el motion). Antes de renderizar, comprobar por código que ningún cuadro con una palabra alineada quede sin texto.
 
 ## 4. Sistema gráfico (lo que hace reconocible la marca)
+Sistema de julio a diciembre de 2026. En piezas nuevas, las placas (2), el nombre (4) y el encabezado en caja (5) se hacen con el **vidrio de la sección 18**; el título apilado, las fotos-tarjeta, la acotación meme y el trend siguen igual.
 Referencia visual: `assets/ref/sistema_grafico.jpg`.
 
 1. **Título apilado del gancho** (15-08): "te va hacer / **vender una** / **PROPIEDAD** / extra por mes" — 4 líneas centradas, tamaños mezclados (Regular chico → ExtraBold mediano → **Black MAYÚSCULA grande** → Regular chico), interlineado negativo (las líneas se pisan), gris carbón sobre la parte de arriba del plano **llevada a blanco con un degradé** (el fondo se funde a blanco detrás del título). Entra palabra por palabra con desenfoque + escala, siguiendo la voz.
@@ -89,6 +91,7 @@ Natural, sin looks marcados. Fran graba mucho en exteriores luminosos (cielo azu
 | **YouTube / VSL / charla (horizontal)** | Mismo sistema tipográfico en 1920×1080: títulos en la pared libre al costado de Fran, placas, fotos-tarjeta con el material vertical, botón animado si hay CTA. Detalle en la sección 11. |
 | **Pauta de webinar (vertical, por ciudad)** | Selfie a cámara + títulos-golpe + placas blancas con motion + B-roll solo de la ciudad que nombra. **Sin portada.** Variante orgánica (evento + ciudad, zona hasta y = 1440). Detalle en la sección 14. |
 | **Reel de opinión en exteriores (pregunta en off)** | Fran de cuerpo entero en una locación, respondiendo una pregunta que le hacen fuera de cámara. Títulos-golpe arriba de la cabeza, 2–3 placas con motion, B-roll propio de la ciudad sobre cada cosa que nombra, música funk. Detalle en la sección 17. |
+| **Recap de clientes / testimonios** (35-12) | Intro con el logo, preguntas en placa de vidrio, nombre fijo de cada cliente, cifras en tarjeta de vidrio, cierre con el logo. Sin portada. Detalle en la sección 19. |
 
 ## 9. Portadas
 Analizadas 2026-10-07 sobre `11-07 FM Argentina` y 5 portadas de mayo (`assets/ref/portadas_mayo.jpg`):
@@ -100,7 +103,7 @@ Analizadas 2026-10-07 sobre `11-07 FM Argentina` y 5 portadas de mayo (`assets/r
 - **Las pautas de webinar NO llevan portada** (corrección de Tomi, 2026-11-26, 15-11 Webinar 3 ORL: "no va"): se entregan sin portada en el frame 0. Es una excepción a la regla de `edicion-reels-base` §4.
 
 ## 10. Referencias analizadas
-`references/piezas.md`: los 4 reels de julio/agosto 2026 que definen esta skill (10-07 Netflix, 11-07 Argentina, 15-08 propiedad extra, 35-08 Entrevista Aleja), con rutas, tiempos y qué recurso aparece en cada uno, más el primer horizontal aprobado (24-10 VSL webinar 2) el primer carrusel de caso de éxito (14 propiedades vendidas) el primer carrusel de tendencia de dos fotos (No tenés que… / Empezá…, §13) el primer carrusel de webinar (orgánico 1, §15) y su variante de caso de éxito (orgánico 2, Angélica Medina).
+`references/piezas.md`: los 4 reels de julio/agosto 2026 que definen esta skill (10-07 Netflix, 11-07 Argentina, 15-08 propiedad extra, 35-08 Entrevista Aleja), con rutas, tiempos y qué recurso aparece en cada uno, más el primer horizontal aprobado (24-10 VSL webinar 2) el primer carrusel de caso de éxito (14 propiedades vendidas) el primer carrusel de tendencia de dos fotos (No tenés que… / Empezá…, §13) el primer carrusel de webinar (orgánico 1, §15) y su variante de caso de éxito (orgánico 2, Angélica Medina), y el recap de clientes 35-12, primera pieza con la identidad nueva (§18 y §19).
 
 ## 11. Video horizontal 1920×1080 (YouTube, VSL, landing de webinar)
 Aprobado en **24-10 FM VSL webinar 2** (2026-10-23): VSL de 92 s para la página de gracias del webinar, Fran sentado a cámara frente a una pared gris con viga de madera. El editor entregó la base ya montada en `EXPORT/` (no se corta nada, regla de `edicion-reels-base`) y se sumó el acabado. Cambiar a horizontal **no cambia la identidad**: mismas fuentes, pesos, colores, placas y animaciones de las secciones 1–5; cambia la puesta en el cuadro.
@@ -247,3 +250,38 @@ Aprobado en **15-12 FM miami** (2026-12-17, v2, 67,8 s), vista en `assets/ref/re
 - **Voz**: Tomi la mejora. Se le pasa la voz cruda montada y vuelve sin desfase; va por `voz_cadena.py … mejorada` (−12,6 LUFS, LRA 2,6 → 1,6). Master −11,1 LUFS / −1,5 dBTP.
 - **Sin portada** (Tomi, 2026-12-17: "no hay que hacer portada para este creativo").
 
+## 18. Identidad nueva: tarjeta de vidrio azul + asterisco (vigente desde el 2026-12-30)
+Tomi pasó la referencia el 2026-12-30 (`assets/ref/identidad_vidrio_origen.jpg`: Fran a cámara, "Tu problema no está" en la tarjeta arriba de la cabeza) y se aplicó por primera vez en el recap 35-12 (`assets/ref/recap_vidrio_2026.jpg`), aprobado: "está perfecto, está increíble". En un reel de Fran a cámara todavía no se probó: ahí la referencia es la captura.
+- **Tarjeta de vidrio** (`Vidrio` en `Placas.tsx`):
+  - Fondo opaco azul acero: `linear-gradient(100deg, rgb(92,113,140), rgb(66,80,102))` con una luz `rgba(150,178,212,.85)` arriba a la izquierda y otra `rgba(130,152,184,.9)` abajo al centro. No es un desenfoque de lo que hay detrás.
+  - Borde de 2,5 px `rgba(214,228,245,.85)`, radio de 42 px, sombra `0 22px 60px rgba(0,0,0,.6)` y brillo interior suave.
+  - Leve inclinación 3D: `rotateY` de −3° que oscila ±1,6° y `rotateZ` de 0,35°.
+- **Asterisco de vidrio**: 6 brazos (3 barras redondeadas), blanco azulado translúcido, montado en la esquina de arriba a la derecha, casi todo por fuera de la tarjeta. Entra girando 0,25 s después de la tarjeta y sigue rotando lento. No puede pisar el texto.
+- **Texto en la tarjeta**: Montserrat blanca, Medium + ExtraBold, con **un solo golpe en Black**. Interletrado de −.03em (−.045em en los golpes) e interlineado cercano a 1. Las palabras entran de a una con desenfoque (0,36 s).
+- **Fondo de las placas**: negro azulado `#06080c` con un halo azul tenue que se mueve despacio. Reemplaza a las placas blancas `#FDFDFD` y negras `#222`. El bloque va centrado en (540, 960).
+- **Etiqueta de nombre**: la misma tarjeta en chico, sin asterisco. Montserrat 40 px, "Nombre **Apellido**", radio de 26 px, borde de 2 px, arriba al centro (y 280–350).
+- **Tarjeta de cifra**: debajo del mentón, reemplaza al subtítulo mientras se dice el dato. Lleva **toda la frase**, con la cifra en Black de 118 px y el resto en 44 px. Cada palabra entra cuando se dice, así que la caja arranca con lugar vacío. Los porcentajes cuentan desde 0.
+- **Logo de Elevate**: el isotipo se dibuja a línea en el centro, se rellena, se corre a la izquierda y aparece ELEVATE.
+- **Subtítulos**: los de la sección 3 (blancos, sin caja, 58 px, Medium + ExtraBold). La tarjeta es para títulos y datos, no para cada subtítulo.
+- **Componentes**: `assets/recap-vidrio/remotion/` (`Placas.tsx`: `Fondo`, `Vidrio`, `Asterisco`, renglón `R`, `Logo`; `Recap.tsx`: `Nombre`, `Sub`, `Tarjeta`, transiciones). Copiarlos a `src/<video>/`, con `data.ejemplo.json` renombrado a `data.json` como formato de los datos.
+- **Cuidado con el render**: Chrome deja cuadros sueltos sin la tarjeta por la inclinación 3D (Tomi lo vio como "fliqueos"). Renderizar dos veces y comparar con `edicion-reels-base/scripts/comparar_renders.py`.
+
+## 19. Recap de clientes con testimonios (vertical)
+Aprobado en **35-12 FM Recap 2026** (2026-12-30, v2, 153,7 s, 14 clientes), vista en `assets/ref/recap_vidrio_2026.jpg`. Usa la identidad de la sección 18. Es para clientes de Elevate que cuentan su resultado; los asistentes al evento van con la sección 16.
+- **Eje**: cómo estaban antes y cómo están ahora. Tres bloques: **ANTES → AHORA → DUDA** ("¿qué le dirías a alguien que está dudando?", pedido de quien maneja las redes de Fran). Van todos los clientes que da Tomi, sin mirar si siguen o son baja.
+- **Estructura**:
+  1. Intro de 3,9 s: logo que se dibuja + "**2026**" + tarjeta "Aceleradora de **negocios inmobiliarios**".
+  2. Placa "¿Cómo estabas **ANTES** de trabajar con Elevate?" (2,6 s) + 7 respuestas.
+  3. Placa "¿Y **AHORA** cómo **estás?**" (2,2 s) + 10 respuestas.
+  4. Placa "¿Qué le dirías a alguien que está **DUDANDO?**" (2,8 s) + 6 respuestas.
+  5. Cierre de 5,4 s: logo + "Gracias por este **26.**" + tarjeta "Vamos por **más** en **2027**".
+- **La pregunta va en placa, no con Fran preguntando a cámara** (corrección de Tomi).
+- **Cada cliente termina la frase** (corrección de Tomi, dos rondas): los cortes a 0,05 s de la palabra "se ven medios abruptos". Salir en una pausa real, con 0,2–0,3 s de aire, aunque el video quede más largo. Si se traba en el medio, se saltea el tropiezo con un cambio de zoom de 1,1.
+- **Encuadre**: las entrevistas filmadas en vertical van a pantalla completa. Las videollamadas van en una ventana de 860×880 con esquinas redondeadas (y 350–1230) sobre el mismo plano desenfocado en azul, con la etiqueta del nombre montada en el borde de arriba.
+- **Nombre fijo durante toda la respuesta**, también cuando el cliente vuelve a aparecer.
+- **Cifras en tarjeta**: 12, 13 cierres · 8 propiedades bajo contrato · 14 reservas en un mes · 9 lotes · 5 propiedades · 78 %.
+- **Transiciones**: zoom con desenfoque de 4 cuadros en cada cambio de persona, sin pisar palabras; zoom lento anclado a los ojos en cada plano.
+- **Música**: "The Only One" (Kinone, instrumental), 12,5 dB bajo la voz con hueco de EQ y al frente en las placas (−14,8 LUFS). Parte tranquila durante el ANTES, **golpe en "¿Y AHORA?"** y acorde final en "2027". Se logró con dos empalmes donde el tema se repite. 107 efectos: whoosh por persona, pop en nombres y cifras, golpe en cada placa.
+- **Audio**: cada frase nivelada a −11 LUFS, master −11 LUFS / −1,4 dB de pico.
+- **Sin portada.**
+- **Scripts** en `assets/recap-vidrio/scripts/`, en este orden: `plan2.py` (cortes), `video3.py` (segmentos), `audio2.py` (voz), `gen.py` (subtítulos, tarjetas y nombres con tiempos por palabra) y `mezcla.py`. Son los del 35-12, para adaptar: los tiempos y textos son de ese video y las rutas se pasan por variables de entorno (`RECAP_W`, `RECAP_VIDEOS`, `RECAP_DATA`, `RECAP_FONTS`, `RECAP_MUSICA`, `RECAP_SFX`, `RECAP_SFX2`).

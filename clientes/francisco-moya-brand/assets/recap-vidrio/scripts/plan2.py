@@ -1,0 +1,33 @@
+import os
+# v2 (correcciones de Tomi 30-12): frases enteras, aire al final, preguntas en placa. Tiempos del archivo original.
+# (id, bloque, clip, tramos, quién)   PL = placa (cuadros)
+P=[
+('PI','INTRO','PL',98,'Intro'),
+('PA','ANTES','PL',66,'¿Cómo estabas antes?'),
+('A2','ANTES','pat',[(908.43,911.32),(911.82,914.46)],'Patricia Condry'),
+('A3','ANTES','cap',[(20.62,23.76)],'Airiam Capestany'),
+('A4','ANTES','arl',[(22.76,29.36)],'Arlenys Oviedo'),
+('A5','ANTES','and',[(642.45,644.00),(651.75,657.56)],'Andrea Almonacid'),
+('A6','ANTES','ini',[(26.50,30.32)],'Iniesta Maglio'),
+('A7','ANTES','mat',[(1039.97,1041.08),(1041.45,1043.76)],'Matías Heras'),
+('A8','ANTES','ang',[(21.42,27.76)],'Ángel Roque'),
+('PB','AHORA','PL',54,'¿Y ahora cómo estás?'),
+('BN','AHORA','nel2',[(38.37,43.90)],'Nélida Gómez'),
+('B1','AHORA','ang',[(29.02,30.27),(31.05,31.78),(34.22,39.58)],'Ángel Roque'),
+('B2','AHORA','mat2',[(1113.33,1115.02),(1115.52,1121.68)],'Matías Heras'),
+('B3','AHORA','pat2',[(1229.74,1234.55)],'Patricia Condry'),
+('B4','AHORA','and2',[(792.65,796.52)],'Andrea Almonacid'),
+('B5','AHORA','ram',[(1151.27,1159.82)],'Ramiro Suran'),
+('B6','AHORA','ale',[(67.22,69.84)],'Alejandra Ramírez'),
+('B7','AHORA','cap2',[(104.20,111.02)],'Airiam Capestany'),
+('B8','AHORA','arl',[(29.40,32.32)],'Arlenys Oviedo'),
+('B9','AHORA','ini',[(33.22,44.26)],'Iniesta Maglio'),
+('PC','DUDA','PL',70,'¿Qué le dirías a alguien que está dudando?'),
+('C1','DUDA','liu',[(1413.85,1418.28)],'Liubel Pérez'),
+('C2','DUDA','dai',[(124.39,129.46)],'Dairon Rubio'),
+('C3','DUDA','mca',[(45.30,49.68)],'Matías Caprotta'),
+('C4','DUDA','cam',[(212.80,217.42)],'Camilo Luna'),
+('C5','DUDA','and3',[(906.70,912.26)],'Andrea Almonacid'),
+('C6','DUDA','ang2',[(101.52,114.31),(115.56,117.48)],'Ángel Roque'),
+('PF','CIERRE','PL',135,'Cierre'),
+]
