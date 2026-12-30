@@ -1,0 +1,47 @@
+<style>
+@font-face{font-family:M;font-weight:500;src:url(assets/Montserrat-Medium.ttf)}
+@font-face{font-family:M;font-weight:600;src:url(assets/Montserrat-SemiBold.ttf)}
+@font-face{font-family:M;font-weight:700;src:url(assets/Montserrat-Bold.ttf)}
+@font-face{font-family:M;font-weight:800;src:url(assets/Montserrat-ExtraBold.ttf)}
+@font-face{font-family:M;font-weight:900;font-style:italic;src:url(assets/Montserrat-BlackItalic.ttf)}
+:root{--navy:#0B2A6F;--azul:#073FA7;--oro:#E2A407;--hueso:#F7F3EA}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#333}
+.placa{width:1080px;height:1080px;position:relative;overflow:hidden;font-family:M;background:var(--hueso);color:var(--navy)}
+.placa.azul{background:radial-gradient(120% 90% at 30% 20%,#1450C8 0%,#073FA7 45%,#06308A 100%);color:#fff}
+/* marco de marca: curva azul arriba-izq, curva abajo-der, filetes dorados */
+.curva-a{position:absolute;left:-1250px;top:-1100px;width:1500px;height:1500px;border-radius:50%;background:var(--azul);z-index:3}
+.filete-a{position:absolute;left:-1190px;top:-1040px;width:1520px;height:1520px;border-radius:50%;border:3px solid var(--oro);z-index:3}
+.curva-b{position:absolute;right:-1250px;bottom:-1330px;width:1600px;height:1600px;border-radius:50%;background:var(--azul);z-index:3}
+.filete-b{position:absolute;right:-1200px;bottom:-1270px;width:1620px;height:1620px;border-radius:50%;border:3px solid var(--oro);z-index:3}
+.azul .curva-a,.azul .curva-b{background:#06308A;opacity:.55}
+/* foto de fondo con fundido al hueso */
+.foto{position:absolute;inset:0;background-size:cover;background-position:center 70%;z-index:1}
+.foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--hueso) 0%,var(--hueso) 42%,rgba(247,243,234,.6) 60%,rgba(247,243,234,.15) 82%,rgba(247,243,234,.05) 100%)}
+.f2::after{background:linear-gradient(180deg,var(--hueso) 0%,var(--hueso) 58%,rgba(247,243,234,.5) 74%,rgba(247,243,234,.1) 95%)}
+.azul .foto::after{background:linear-gradient(180deg,#073FA7 0%,#073FA7 45%,rgba(7,63,167,.6) 62%,rgba(7,63,167,.1) 85%)}
+.cont{position:absolute;left:150px;right:110px;top:150px;z-index:5}
+.t{font-weight:600;font-size:76px;line-height:1.08;letter-spacing:-1.5px}
+.caja{display:inline-block;margin:14px 0 0 -18px;padding:6px 30px 16px 30px;border-radius:18px;
+  background:linear-gradient(180deg,#0E47B8,#073FA7);color:#fff;font-weight:900;font-style:italic;font-size:80px;letter-spacing:-1px;
+  box-shadow:-10px 0 0 var(--oro),0 10px 30px rgba(7,40,110,.25)}
+.caja.oro{background:linear-gradient(90deg,#B98100,#E2A407 45%,#F4CF5B 75%,#D99A00);color:var(--navy);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.linea{width:440px;height:4px;margin:44px 0 34px;background:linear-gradient(90deg,var(--oro),rgba(226,164,7,.6))}
+.b{font-weight:500;font-size:46px;line-height:1.25;letter-spacing:-.5px}
+.b strong{font-weight:800;color:var(--azul)}
+.azul .b strong{color:#F2C14E}
+.checks{margin-top:34px}
+.checks div{display:flex;align-items:center;gap:22px;font-weight:500;font-size:42px;margin-bottom:24px;letter-spacing:-.5px}
+.checks i{flex:none;width:58px;height:58px;border-radius:50%;background:linear-gradient(180deg,#F1C24A,#D99A00);display:grid;place-items:center}
+.checks i::after{content:"";width:22px;height:12px;border:solid #fff;border-width:0 0 6px 6px;transform:rotate(-45deg) translate(2px,-3px)}
+.checks strong{font-weight:800;color:var(--azul)}
+.retrato{position:absolute;right:80px;top:270px;width:470px;height:580px;border-radius:26px;border:7px solid var(--oro);
+  background:url(assets/isledys.jpg) center 75%/118% auto no-repeat #5d6f80;z-index:4;box-shadow:0 20px 40px rgba(7,40,110,.25)}
+.eho{position:absolute;left:70px;bottom:62px;width:125px;z-index:6}
+.pio{position:absolute;right:62px;bottom:52px;width:300px;z-index:6;border-radius:10px}
+.wa{width:170px;height:170px;border-radius:50%;background:#fff;display:grid;place-items:center;margin:60px auto 50px;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.wa div{width:120px;height:120px;border-radius:50%;background:#25D366;display:grid;place-items:center;color:#fff;font:800 64px M}
+.flecha{position:absolute;left:50%;bottom:70px;transform:translateX(-50%);width:16px;height:120px;background:var(--oro);border-radius:8px;z-index:5}
+.flecha::after{content:"";position:absolute;left:50%;bottom:-6px;width:70px;height:70px;border:solid var(--oro);border-width:0 16px 16px 0;border-radius:6px;transform:translateX(-50%) rotate(45deg)}
+.etq{position:absolute;top:18px;right:24px;z-index:9;font:700 20px M;color:#999;background:rgba(255,255,255,.8);padding:4px 10px;border-radius:6px}
+</style></head>
