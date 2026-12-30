@@ -13,6 +13,8 @@ Lo que se usó en las referencias (Motion Array, se descarga dentro de cada `PRO
 - *Gimme that Groove!* (Mixkit 872, instrumental): usada en K (desde 8,042 s) y M (desde 12 s, banda de voz 11,7 dB bajo el total → −16 dB bajo la voz con EQ −4). Aprobada en las dos; no repetirla en piezas seguidas.
 - *Cherry on Top* (Mixkit 983, instrumental funk): usada en N (10-12) desde 0 s, 105 s de largo, parejo (−16 a −19 LUFS en todo el tema, sin intro suave). Banda de voz 7,7 dB bajo el total → −16 dB bajo la voz con hueco de EQ. Aprobada.
 
+- *Sounds Good* (Mixkit 1077, funk): usada en O (11-12) desde 59,8 s para que el final natural del tema (≈ 94 s) caiga en el cierre. Banda de voz 7,4 dB bajo el total → −16 dB bajo la voz con hueco de EQ. Break suave entre 17 y 24 s. Aprobada.
+
 Para los próximos: buscar en Motion Array o en Pixabay Music (género funk, "Editor's Choice") "funk", "funky groove", "corporate upbeat": 100–120 BPM, sin voces. **`Bounce Me Brother` de `{MUSICA}/` no** (rechazado por el editor en 21-12: "no utilices ese tema, buscá uno estilo funk por tu cuenta"); el resto de `{MUSICA}/` (cinemático, trap, clásica) tampoco va con ROC.
 
 ## SFX (`{SFX}/`)

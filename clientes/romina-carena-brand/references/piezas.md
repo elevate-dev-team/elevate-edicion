@@ -129,3 +129,12 @@ Todas 1080×1920, 25 fps. Rutas relativas a `{CARPETA_CLIENTE}/01 REELS/`. El fi
 - **Acabado:** light leaks en los cambios de bloque (entrada al off, al cartel, al B-roll, al segundo off, al CTA), whip/zoom-blur en los cortes del B-roll, 34 SFX (whoosh, swipe, pop en títulos e íconos, check en los tres íconos, click, ding en el contador, wink en el punch).
 - **Audio:** voz mejorada por el editor (desfase 0) nivelada por toma con `voz_cadena.py … mejorada` (−13,1 LUFS, LRA de cada toma 1,7–4,0 → 0,7–1,1). *Cherry on Top* (Mixkit 983) desde 0 s, −16 dB bajo la voz. Master −11,0 LUFS / −1,4 dBFS; hook −10,6, cuerpo −11,2, CTA −10,6.
 - **Portada:** la hizo el editor (ver SKILL §5); Claude le pasó 3 frames de Romina con la boca cerrada/sonriendo y 2 del tema, y una versión en Canva.
+
+## O. Reel a cámara con motion debajo del subtítulo "Si tu familia te ayuda con el anticipo" — `12 DICIEMBRE/11-12 ROC` (34,3 s, 30 fps, −11,0 LUFS / −1,4 dB; Remotion)
+- **Crudos:** 5 tomas a cámara en 720×1280, una sin imagen (lente tapada, solo audio) y una muda con la acción del sobre. Punches de 1,04–1,14× a 1,26–1,32× anclados a los ojos.
+- **Estructura:** hook → banco revisa dos meses / depósito grande → off sobre B-roll (sobre, dólares, papeles, llave) → lo que sí funciona (firma encima de "que es un regalo") → CTA "hablalo con tu lender".
+- **Texto:** una altura de subtítulo por plano (mentón más bajo + 26 px); motion 112 px más abajo. Golpes: Birthstone + Black Italic con glow. "TRANSFERENCIA", "JUSTIFICAR", "EFECTIVO" y "DEVOLVER" en salvia con borde blanco.
+- **Montos ocultos:** el depósito se ve como "$" y una barra, sin cifra.
+- **Transiciones:** light leak en los 4 cambios de bloque, zoom-blur en los cortes del B-roll. 40 SFX (swipe, whoosh, pop, click, stamp, check, DINERO), sin wink.
+- **Audio:** voz mejorada por el editor (desfase 0) nivelada por toma sin EQ ni reductor (`voz.py`: −20,6/−25,3 → −13 LUFS, LRA de cada toma 2,0–4,1 → 1,1–2,1). *Sounds Good* (Mixkit 1077) desde 59,8 s, −16 dB bajo la voz, con el final natural del tema en el cierre.
+- **Técnica:** un hijo con `transform` dentro de un padre con `filter: drop-shadow` parpadeó en el render secuencial (la tarjeta desaparecía en cuadros salteados); se resolvió con `box-shadow` y capas hermanas. `parpadeo.py` lo detecta en el mp4.
