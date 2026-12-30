@@ -99,3 +99,9 @@ Se baja con `curl -L https://www.pexels.com/download/video/<id>/` (la búsqueda 
 | `PAREJA 8.mp4` (banco) | desde 2,0 s | "encontró la propiedad" (pareja de espaldas frente a una casa con garage; texto en y 740–930, sobre el techo) |
 | `CLIENTE REAL STATE 6.mp4` (banco, 2160×3840, 25 fps → 30) | desde 1,0 s | "algún cliente trabado con algún lender" (él se saca los lentes frente a la laptop, ella preocupada; cabezas desde y ≈ 820 → texto en y 450–700 con velo navy). Levantar medios: el clip viene gris. **Ya se había usado en el 03-10** ("CLIENTE REAL STATE 6"): no volver a usarlo pronto |
 | Pexels 6963875 (foto) | — | portada; no usar a esta pareja en el B-roll del mismo video |
+
+## Recursos usados en 13-01 (video gráfico)
+| Recurso | Tramo | Uso |
+|---|---|---|
+| Canva `generate-image`, media MAHfO3bZt4M | escena 1 y portada | hombre de espaldas en la vereda, casa de Florida enfrente (sin cara, cielo libre arriba para las cajas) |
+| *Dude* (Mixkit 1190), 100,15 BPM | desde 80,83 s | golpe final (104,791 s) en el remate "punto estás." |
